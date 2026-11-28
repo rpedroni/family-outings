@@ -2052,10 +2052,10 @@
     "area": "nearby",
     "setting": "mixed",
     "cost": "free",
-    "description": "Unidade do Sesc na região metropolitana, com programação de teatro, circo e música. A sessão cadastrada tem data e horário próprios; não representa visita livre permanente.",
+    "description": "Unidade do Sesc na região metropolitana, com programação de teatro, circo e música. As sessões cadastradas têm datas e horários próprios; não representam visita livre permanente.",
     "url": "https://www.sescpr.com.br/atividade/espetaculo-teatral-numeros-com-cia-os-palhacos-de-rua-pr-1400/",
     "checkedAt": "2026-11-05",
-    "updatedAt": "2026-11-05T17:49:51-03:00",
+    "updatedAt": "2026-11-28T17:48:33-03:00",
     "crowdNote": "Não há previsão de lotação verificada. Gratuidade não garante tranquilidade nem disponibilidade de lugares.",
     "logisticsNote": "Av. Rocha Pombo, 2864, São José dos Pinhais/PR. A unidade reúne salas e quadra de areia; o ambiente específico do espetáculo não foi informado. Confira as condições de cada atividade. Estrutura para bebês e carrinhos não verificada.",
     "activities": [
@@ -2069,6 +2069,28 @@
         "kind": "event",
         "startsAt": "2026-11-06",
         "endsAt": "2026-11-06"
+      },
+      {
+        "id": "sesc-sao-jose-dos-pinhais--um-pinheiro-diferente-2026-12-04",
+        "title": "Um Pinheiro Diferente — 4 de dezembro de 2026",
+        "description": "Espetáculo gratuito da Cia. Artística Cobaia Cênica (SC), em 4/12/2026, das 14h às 14h50, no Sesc São José dos Pinhais. Uma história de Natal sobre um pinheiro diferente dos demais, aceitação e respeito às diferenças. O operador o classifica no gênero teatro de rua, mas não identifica o espaço exato da apresentação. Endereço: Av. Rocha Pombo, 2864, São José dos Pinhais/PR. A página oficial não informa necessidade de inscrição, retirada de ingressos, capacidade ou disponibilidade de lugares. Idade mínima, regras para bebês acompanhantes, fraldário e acesso com carrinho não foram confirmados. Não há previsão de lotação; gratuidade não garante tranquilidade.",
+        "updatedAt": "2026-11-28T17:48:33-03:00",
+        "checkedAt": "2026-11-28",
+        "url": "https://www.sescpr.com.br/atividade/espetaculo-teatral-um-pinheiro-diferente-com-cia-artistica-cobaia-cenica-sc-04-12-2026-1400-2/?from-unidade=sesc-sao-jose-dos-pinhais",
+        "kind": "event",
+        "startsAt": "2026-12-04",
+        "endsAt": "2026-12-04"
+      },
+      {
+        "id": "sesc-sao-jose-dos-pinhais--baquetinha-2026-12-17",
+        "title": "Baquetinhá — Grupo Baquetá — 17 de dezembro de 2026",
+        "description": "Espetáculo gratuito para infâncias, em 17/12/2026, das 15h às 16h, no teatro do Sesc São José dos Pinhais. O Grupo Baquetá mistura música, histórias, formas animadas e jogos de mão, com interatividade e manifestações afro-brasileiras, africanas e indígenas. O repertório inclui a Congada da Lapa e o fandango do litoral paranaense. Duração oficial: 60 minutos; intensidade sonora não informada. Endereço: Av. Rocha Pombo, 2864, São José dos Pinhais/PR. A página oficial não informa necessidade de inscrição, retirada de ingressos, capacidade ou disponibilidade de lugares. Idade mínima, regras para bebês acompanhantes, fraldário e acesso com carrinho não foram confirmados. Não há previsão de lotação; gratuidade não garante tranquilidade.",
+        "updatedAt": "2026-11-28T17:48:33-03:00",
+        "checkedAt": "2026-11-28",
+        "url": "https://www.sescpr.com.br/atividade/espetaculo-para-infancias-baquetinha-com-grupo-baqueta-17-12-2026-1500/?from-unidade=sesc-sao-jose-dos-pinhais",
+        "kind": "event",
+        "startsAt": "2026-12-17",
+        "endsAt": "2026-12-17"
       }
     ]
   },
