@@ -2051,13 +2051,13 @@
     "city": "São José dos Pinhais/PR",
     "area": "nearby",
     "setting": "mixed",
-    "cost": "free",
+    "cost": "unknown",
     "description": "Unidade do Sesc na região metropolitana, com programação de teatro, circo e música. As sessões cadastradas têm datas e horários próprios; não representam visita livre permanente.",
     "url": "https://www.sescpr.com.br/atividade/espetaculo-teatral-numeros-com-cia-os-palhacos-de-rua-pr-1400/",
     "checkedAt": "2026-11-05",
-    "updatedAt": "2026-11-28T17:48:33-03:00",
+    "updatedAt": "2026-11-29T17:50:00-03:00",
     "crowdNote": "Não há previsão de lotação verificada. Gratuidade não garante tranquilidade nem disponibilidade de lugares.",
-    "logisticsNote": "Av. Rocha Pombo, 2864, São José dos Pinhais/PR. A unidade reúne salas e quadra de areia; o ambiente específico do espetáculo não foi informado. Confira as condições de cada atividade. Estrutura para bebês e carrinhos não verificada.",
+    "logisticsNote": "Av. Rocha Pombo, 2864, São José dos Pinhais/PR. A unidade reúne salas e quadra de areia; o ambiente específico do espetáculo não foi informado. Confira as condições de cada atividade. Estrutura para bebês e carrinhos não verificada. A programação reúne espetáculos gratuitos e colônia de férias paga; confira o preço na atividade escolhida. Para janeiro de 2027, o Brincando nas Férias é vendido em pacotes semanais, sem diária.",
     "activities": [
       {
         "id": "sesc-sao-jose-dos-pinhais--numeros-2026-11-06",
@@ -2091,6 +2091,17 @@
         "kind": "event",
         "startsAt": "2026-12-17",
         "endsAt": "2026-12-17"
+      },
+      {
+        "id": "sesc-sao-jose-dos-pinhais--brincando-nas-ferias-2027-01",
+        "title": "Sesc Brincando nas Férias — janeiro de 2027",
+        "description": "Colônia de férias no Sesc São José dos Pinhais, em São José dos Pinhais/PR, anunciada para o período de 18 a 29/01/2027, das 13h às 17h30. Oferece oficinas artísticas, recreação, esportes e atividades culturais, com lanche incluído. Faixa oficial de 4 a 12 anos: bebês e menores de 4 anos não estão incluídos. Venda por pacote semanal, sem cobrança diária; a página não detalha os dias de cada módulo, portanto o intervalo não deve ser interpretado como funcionamento diário, inclusive fins de semana. Valor semanal anunciado: R$ 100 para dependentes de trabalhadores do comércio, R$ 140 para empresários e conveniados e R$ 160 para o público em geral. De 23/11 a 12/12/2026, as inscrições são exclusivas para dependentes de trabalhadores do comércio; a página não informa a data exata de abertura para os demais públicos. Vagas limitadas, sem disponibilidade confirmada. Endereço: Av. Rocha Pombo, 2864. Não é visita livre nem programa para bebês; regras de acompanhamento, acessibilidade e estrutura para acompanhantes não foram detalhadas. Não há previsão de lotação verificada.",
+        "updatedAt": "2026-11-29T17:50:00-03:00",
+        "checkedAt": "2026-11-29",
+        "url": "https://www.sescpr.com.br/atividade/sesc-brincando-nas-ferias-1300-50/",
+        "kind": "event",
+        "startsAt": "2027-01-18",
+        "endsAt": "2027-01-29"
       }
     ]
   },
