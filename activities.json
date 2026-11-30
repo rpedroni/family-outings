@@ -2247,23 +2247,23 @@
     "area": "curitiba",
     "setting": "outdoor",
     "cost": "free",
-    "description": "Parque de Curitiba/PR com apresentação natalina ao ar livre que combina teatro, dança, música, projeções e águas dançantes. Este cadastro registra sessões anunciadas, sem confirmar visitação a todas as estruturas do parque.",
+    "description": "ATENÇÃO — estreia adiada: o Curitiba Cult informou em 30/11/2026 que o Show de Águas — O Natal da Natureza, cuja estreia estava prevista para 02/12, foi adiado e terá nova data divulgada pela organização. Não considere confirmadas as sessões de 4 a 6/12 anteriormente anunciadas. O aviso não significa fechamento do Parque Tingui. A confirmação direta do adiamento pela organização não foi obtida nesta consulta. Fonte do alerta: https://curitibacult.com.br/natal-de-curitiba-tem-semana-de-estreias-com-bale-atracoes-da-disney-e-espetaculos-no-centro/. Parque de Curitiba/PR com apresentação natalina ao ar livre que combina teatro, dança, música, projeções e águas dançantes. Este cadastro registra sessões anunciadas, sem confirmar visitação a todas as estruturas do parque.",
     "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/ensaios-a-todo-vapor-natal-de-curitiba-tera-365-sessoes-de-apresentacoes-artisticas/",
     "checkedAt": "2026-11-18",
     "crowdNote": "Não há previsão de lotação verificada. Espetáculos natalinos podem concentrar público; entrada gratuita não significa pouco movimento.",
-    "logisticsNote": "Endereço do espetáculo: Avenida Fredolin Wolf, 1870, São João, Curitiba/PR. Apresentações gratuitas às 20h. A fonte não informa duração, classificação etária, retirada de ingressos, política para chuva, acessibilidade do ponto de apresentação ou estrutura para bebês. Há luzes, projeções e música; a adequação sensorial para bebês não foi confirmada.",
-    "updatedAt": "2026-11-18T17:51:07-03:00",
+    "logisticsNote": "ATENÇÃO — estreia adiada: o Curitiba Cult informou em 30/11/2026 que o Show de Águas — O Natal da Natureza, cuja estreia estava prevista para 02/12, foi adiado e terá nova data divulgada pela organização. Não considere confirmadas as sessões de 4 a 6/12 anteriormente anunciadas. O aviso não significa fechamento do Parque Tingui. A confirmação direta do adiamento pela organização não foi obtida nesta consulta. Fonte do alerta: https://curitibacult.com.br/natal-de-curitiba-tem-semana-de-estreias-com-bale-atracoes-da-disney-e-espetaculos-no-centro/. Endereço do espetáculo: Avenida Fredolin Wolf, 1870, São João, Curitiba/PR. Apresentações gratuitas às 20h. A fonte não informa duração, classificação etária, retirada de ingressos, política para chuva, acessibilidade do ponto de apresentação ou estrutura para bebês. Há luzes, projeções e música; a adequação sensorial para bebês não foi confirmada.",
+    "updatedAt": "2026-11-30T17:49:16-03:00",
     "activities": [
       {
         "id": "parque-tingui--natal-da-natureza-primeiro-fim-de-semana-2026-12-04",
         "title": "Natal da Natureza — primeiro fim de semana de 2026",
-        "description": "Show de Águas — O Natal da Natureza, gratuito no Parque Tingui, em Curitiba/PR, com 40 atores e bailarinos, luz, música, balé, teatro, projeções e águas dançantes. Este item reúne as sessões de 4, 5 e 6/12/2026, às 20h, primeiro fim de semana da temporada. A FCC anunciou apresentações de 2 a 30/12/2026, exceto terças-feiras; outras sessões não estão incluídas neste item. Endereço: Avenida Fredolin Wolf, 1870, São João. A notícia oficial de 18/11/2026 confirma datas, local, horário e gratuidade. Duração, classificação etária, regras de retirada de ingressos, política para chuva, fraldário e acesso com carrinho não informados. As luzes, projeções e música merecem atenção ao planejar com crianças pequenas; não foi confirmada adequação sensorial para bebês. Não há previsão de lotação e a gratuidade não indica tranquilidade.",
-        "updatedAt": "2026-11-18T17:51:07-03:00",
-        "checkedAt": "2026-11-18",
+        "description": "ATENÇÃO — estreia adiada: o Curitiba Cult informou em 30/11/2026 que o Show de Águas — O Natal da Natureza, cuja estreia estava prevista para 02/12, foi adiado e terá nova data divulgada pela organização. Não considere confirmadas as sessões de 4 a 6/12 anteriormente anunciadas. O aviso não significa fechamento do Parque Tingui. A confirmação direta do adiamento pela organização não foi obtida nesta consulta. Fonte do alerta: https://curitibacult.com.br/natal-de-curitiba-tem-semana-de-estreias-com-bale-atracoes-da-disney-e-espetaculos-no-centro/. Histórico do anúncio anterior: Show de Águas — O Natal da Natureza, gratuito no Parque Tingui, em Curitiba/PR, com 40 atores e bailarinos, luz, música, balé, teatro, projeções e águas dançantes. Este item reúne as sessões de 4, 5 e 6/12/2026, às 20h, primeiro fim de semana da temporada. A FCC anunciou apresentações de 2 a 30/12/2026, exceto terças-feiras; outras sessões não estão incluídas neste item. Endereço: Avenida Fredolin Wolf, 1870, São João. A notícia oficial de 18/11/2026 confirma datas, local, horário e gratuidade. Duração, classificação etária, regras de retirada de ingressos, política para chuva, fraldário e acesso com carrinho não informados. As luzes, projeções e música merecem atenção ao planejar com crianças pequenas; não foi confirmada adequação sensorial para bebês. Não há previsão de lotação e a gratuidade não indica tranquilidade.",
+        "updatedAt": "2026-11-30T17:49:16-03:00",
+        "checkedAt": "2026-11-30",
         "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/ensaios-a-todo-vapor-natal-de-curitiba-tera-365-sessoes-de-apresentacoes-artisticas/",
         "kind": "event",
-        "startsAt": "2026-12-04",
-        "endsAt": "2026-12-06"
+        "startsAt": null,
+        "endsAt": null
       }
     ]
   },
@@ -2348,6 +2348,45 @@
         "kind": "visit",
         "startsAt": null,
         "endsAt": null
+      }
+    ]
+  },
+  {
+    "id": "memorial-curitiba",
+    "name": "Memorial de Curitiba — programação cultural",
+    "category": "show",
+    "city": "Curitiba/PR",
+    "area": "curitiba",
+    "setting": "mixed",
+    "cost": "free",
+    "description": "Espaço cultural de Curitiba/PR com apresentações natalinas em Libras. Este cadastro reúne sessões no Memorial; a fonte não especifica a sala e não permite atribuí-las ao teatro cadastrado separadamente.",
+    "url": "https://www.instagram.com/fcccuritiba/reel/DgYBxSlPxh6/",
+    "checkedAt": "2026-11-30",
+    "updatedAt": "2026-11-30T17:49:16-03:00",
+    "crowdNote": "Não há previsão de lotação. Acesso gratuito sem inscrição não garante lugar nem pouco movimento.",
+    "logisticsNote": "O anúncio da Fundação Cultural identifica o Memorial de Curitiba, sem especificar sala, duração ou estrutura para bebês e carrinhos. As sessões cadastradas não exigem inscrição nem ingresso.",
+    "activities": [
+      {
+        "id": "memorial-curitiba--maos-natalinas-2026-12-13",
+        "title": "Mãos Natalinas — 13 de dezembro de 2026",
+        "description": "Espetáculo gratuito Mãos Natalinas no Memorial de Curitiba, em Curitiba/PR, em 13/12/2026, com sessões às 11h e às 13h. Três artistas surdos encenam em Libras uma experiência natalina com elementos visuais e sensoriais, a partir das referências da comunidade surda. A FCC informa que não é necessário inscrição nem ingresso: participação por chegada, sem disponibilidade garantida. O anúncio não especifica sala, duração, idade mínima, interpretação em português, intensidade dos estímulos ou condições para bebês e carrinhos. Não presumir que apresentação em Libras seja silenciosa. Não há previsão de lotação.",
+        "updatedAt": "2026-11-30T17:49:16-03:00",
+        "checkedAt": "2026-11-30",
+        "url": "https://www.instagram.com/fcccuritiba/reel/DgYBxSlPxh6/",
+        "kind": "event",
+        "startsAt": "2026-12-13",
+        "endsAt": "2026-12-13"
+      },
+      {
+        "id": "memorial-curitiba--maos-natalinas-2026-12-20",
+        "title": "Mãos Natalinas — 20 de dezembro de 2026",
+        "description": "Espetáculo gratuito Mãos Natalinas no Memorial de Curitiba, em Curitiba/PR, em 20/12/2026, com sessões às 11h e às 13h. Três artistas surdos encenam em Libras uma experiência natalina com elementos visuais e sensoriais, a partir das referências da comunidade surda. A FCC informa que não é necessário inscrição nem ingresso: participação por chegada, sem disponibilidade garantida. O anúncio não especifica sala, duração, idade mínima, interpretação em português, intensidade dos estímulos ou condições para bebês e carrinhos. Não presumir que apresentação em Libras seja silenciosa. Não há previsão de lotação.",
+        "updatedAt": "2026-11-30T17:49:16-03:00",
+        "checkedAt": "2026-11-30",
+        "url": "https://www.instagram.com/fcccuritiba/reel/DgYBxSlPxh6/",
+        "kind": "event",
+        "startsAt": "2026-12-20",
+        "endsAt": "2026-12-20"
       }
     ]
   }
