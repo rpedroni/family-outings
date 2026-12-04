@@ -1365,7 +1365,7 @@
     "checkedAt": "2026-10-11",
     "crowdNote": "Não há previsão de movimento verificada. Gratuidade e inscrição não garantem ambiente tranquilo. Oficinas abertas podem depender de materiais disponíveis na chegada.",
     "logisticsNote": "A ficha oficial da FCC informa Rua Mateus Leme, 4700, São Lourenço. A oficina Criando Um Parque São Lourenço acontece em 11/10/2026, das 10h às 14h, gratuitamente e sem inscrição. O ponto exato da atividade dentro do Memorial não foi especificado. Fraldário, acesso com carrinho e regras específicas para bebês não foram verificados. A visitação regular e as visitas mediadas têm regras próprias; não transferir a dispensa de inscrição da oficina para outros programas. Visitas mediadas gratuitas aos sábados, às 11h, anunciadas pelo próprio Memorial em 29/9/2026 e reiteradas na programação de outubro publicada em 8/10. A programação mais recente orienta inscrição via ZET pelo link da bio; vagas não verificadas. Não confundir com visitas acompanhadas de oficina para grupos de 10 a 40 pessoas, agendadas de quarta a sexta. Atualização para novembro de 2026: o anúncio oficial de 29/10 confirma visitas mediadas gratuitas, de classificação livre, todos os sábados do mês às 11h, com inscrição no Guia Curitiba. Essa orientação mais recente substitui a indicação de inscrição via ZET para estas sessões. O Guia Curitiba não pôde ser acessado na consulta de 1/11; vagas não confirmadas. As oficinas de modelagem em argila das 10h30 têm inscrição própria e não estão automaticamente incluídas na visita. Fonte: https://www.instagram.com/memorialparanista/p/DfGIzGWI0jH/",
-    "updatedAt": "2026-11-24T17:49:44-03:00",
+    "updatedAt": "2026-12-04T17:48:41-03:00",
     "activities": [
       {
         "id": "memorial-paranista--criando-um-parque-sao-lourenco-2026-10-11",
@@ -1498,6 +1498,17 @@
         "kind": "event",
         "startsAt": "2026-12-18",
         "endsAt": "2026-12-18"
+      },
+      {
+        "id": "memorial-paranista--concerto-natalino-2026",
+        "title": "Concerto Natalino — 15 a 19 de dezembro de 2026",
+        "description": "Apresentações gratuitas no Memorial Paranista, Curitiba/PR, de 15 a 19/12/2026, diariamente às 19h30. O coral Ottava Bassa, com mais de 60 integrantes, e uma orquestra ao vivo apresentam clássicos natalinos, com comentários sobre as canções e formação simbólica de um presépio vivo ao final. Rua Mateus Leme, 4700, São Lourenço. A notícia não especifica duração, necessidade de ingresso ou reserva, capacidade, local exato dentro do Memorial, classificação etária ou condições para bebês e carrinhos. Não é oficina infantil. Considere o horário noturno e a música ao vivo; não há previsão de lotação nem garantia de ambiente silencioso.",
+        "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/memorial-paranista-promove-oficinas-de-natal-com-atividades-para-adultos-e-criancas/",
+        "kind": "event",
+        "startsAt": "2026-12-15",
+        "endsAt": "2026-12-19",
+        "checkedAt": "2026-12-04",
+        "updatedAt": "2026-12-04T17:48:41-03:00"
       }
     ]
   },
@@ -2442,6 +2453,56 @@
         "kind": "event",
         "startsAt": "2026-12-20",
         "endsAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "bosque-alemao",
+    "name": "Bosque Alemão",
+    "category": "park",
+    "city": "Curitiba",
+    "area": "curitiba",
+    "setting": "mixed",
+    "cost": "free",
+    "description": "Bosque em Curitiba/PR com programação natalina no Oratório de Bach e contação de histórias na Casa Encantada. As atividades abaixo têm horários e condições próprios; não representam acesso irrestrito às instalações.",
+    "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/bosque-alemao-entra-na-programacao-com-decoracao-de-bolachas-e-historias-de-bruxinhas/",
+    "checkedAt": "2026-12-04",
+    "crowdNote": "Não há previsão de lotação verificada. A oficina de bolachas tem 40 vagas por sessão, preenchidas por ordem de chegada; gratuidade não garante tranquilidade ou vaga.",
+    "logisticsNote": "Oratório de Bach/Casa do Pão de Mel: Rua Nicolo Paganini, s/n, Vista Alegre. Casa Encantada: Rua Schumann, 279, Vista Alegre. A programação natalina anunciada vai de 28/11 a 23/12/2026. Os horários da oficina e da contação são diferentes; sessões escolares não são abertas às famílias. A fonte não informa idade mínima, fraldário, percurso acessível com carrinho nem condições para bebês.",
+    "updatedAt": "2026-12-04T17:48:41-03:00",
+    "activities": [
+      {
+        "id": "bosque-alemao--bolachas-decoradas-natal-2026",
+        "title": "Oficinas de Bolachas Decoradas — Natal 2026",
+        "description": "No Oratório de Bach, transformado em Casa do Pão de Mel, no Bosque Alemão, Curitiba/PR, de 28/11 a 23/12/2026. Oficinas gratuitas de decoração de bolachas, com presença anunciada de Papai e Mamãe Noel. Segunda a quarta: 17h30 e 19h; quinta a domingo: 14h, 15h30, 17h30 e 19h. Duração de uma hora, 40 vagas por sessão, por ordem de chegada e sem inscrição prévia. Não há garantia de vaga ou de menor movimento. Rua Nicolo Paganini, s/n, Vista Alegre. Idade mínima, ingredientes/alergênicos, condições para bebês acompanhantes e circulação de carrinhos não informados. Não presumir que as bolachas sejam adequadas a restrições alimentares.",
+        "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/bosque-alemao-entra-na-programacao-com-decoracao-de-bolachas-e-historias-de-bruxinhas/",
+        "kind": "event",
+        "startsAt": "2026-11-28",
+        "endsAt": "2026-12-23",
+        "checkedAt": "2026-12-04",
+        "updatedAt": "2026-12-04T17:48:41-03:00"
+      },
+      {
+        "id": "bosque-alemao--historias-casa-encantada-2026-12-05",
+        "title": "Histórias na Casa Encantada — 5 de dezembro de 2026",
+        "description": "Contação de histórias com as bruxinhas da Casa Encantada, no Bosque Alemão, Curitiba/PR, em 05/12/2026, às 10h, 11h, 14h e 16h, para o público geral. Sessões gratuitas da programação natalina; esta ficha registra apenas este dia do fim de semana. Local: Rua Schumann, 279, Vista Alegre. A fonte não informa duração, capacidade, reserva, idade mínima nem condições específicas para bebês ou carrinhos. Não há previsão de lotação. Atenção à programação dos dias úteis: de 1 a 18/12, as sessões diurnas de terça a sexta são exclusivas para escolas; a sessão das 19h é para o público geral. A Casa Encantada fecha às segundas-feiras.",
+        "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/bosque-alemao-entra-na-programacao-com-decoracao-de-bolachas-e-historias-de-bruxinhas/",
+        "kind": "event",
+        "startsAt": "2026-12-05",
+        "endsAt": "2026-12-05",
+        "checkedAt": "2026-12-04",
+        "updatedAt": "2026-12-04T17:48:41-03:00"
+      },
+      {
+        "id": "bosque-alemao--historias-casa-encantada-2026-12-06",
+        "title": "Histórias na Casa Encantada — 6 de dezembro de 2026",
+        "description": "Contação de histórias com as bruxinhas da Casa Encantada, no Bosque Alemão, Curitiba/PR, em 06/12/2026, às 10h, 11h, 14h e 16h, para o público geral. Sessões gratuitas da programação natalina; esta ficha registra apenas este dia do fim de semana. Local: Rua Schumann, 279, Vista Alegre. A fonte não informa duração, capacidade, reserva, idade mínima nem condições específicas para bebês ou carrinhos. Não há previsão de lotação. Atenção à programação dos dias úteis: de 1 a 18/12, as sessões diurnas de terça a sexta são exclusivas para escolas; a sessão das 19h é para o público geral. A Casa Encantada fecha às segundas-feiras.",
+        "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/bosque-alemao-entra-na-programacao-com-decoracao-de-bolachas-e-historias-de-bruxinhas/",
+        "kind": "event",
+        "startsAt": "2026-12-06",
+        "endsAt": "2026-12-06",
+        "checkedAt": "2026-12-04",
+        "updatedAt": "2026-12-04T17:48:41-03:00"
       }
     ]
   }
