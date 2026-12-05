@@ -1808,10 +1808,10 @@
     "area": "curitiba",
     "setting": "mixed",
     "cost": "unknown",
-    "description": "Espaço cultural no Centro de Curitiba/PR com cinema, narração de histórias e visitas mediadas ao patrimônio. As atividades regulares cadastradas são gratuitas e têm regras próprias de agendamento; a visita patrimonial depende de confirmação. A programação também inclui espetáculo natalino ao ar livre, na fachada, com condições de acesso ainda não detalhadas na notícia oficial.",
+    "description": "Espaço cultural no Centro de Curitiba/PR com cinema, narração de histórias e visitas mediadas ao patrimônio. As atividades regulares cadastradas são gratuitas e têm regras próprias de agendamento; a visita patrimonial depende de confirmação. A programação também inclui espetáculo natalino ao ar livre, na fachada, com entrada gratuita confirmada pelo Sesc; regras de retirada de ingresso e disponibilidade não foram esclarecidas.",
     "url": "https://www.sescpr.com.br/unidade/sesc-paco-da-liberdade/",
     "checkedAt": "2026-10-20",
-    "updatedAt": "2026-11-19T17:48:59-03:00",
+    "updatedAt": "2026-12-05T17:51:03-03:00",
     "crowdNote": "Não há previsão de movimento verificada. A Hora do Conto anuncia 10 vagas, sem confirmação de disponibilidade; não extrapolar essa capacidade para o cinema ou para toda a unidade.",
     "logisticsNote": "Praça Generoso Marques, 189, Curitiba/PR. A unidade informa terça a sexta das 10h às 21h, sábados das 10h às 17h45 e domingos e feriados das 11h às 17h. Esses são horários da unidade, não sessões contínuas das atividades. Hora do Conto na biblioteca, mediante agendamento; cinema no CinePensamento. Fraldário, circulação com carrinho e regras para bebês não verificados. A visita patrimonial exige confirmação prévia e tem mínimo de três e máximo de 25 participantes por horário. A página apresenta divergência entre os horários do serviço e do formulário; confira os detalhes na atividade e aguarde a confirmação antes de organizar o deslocamento. Atenção ao feriado de 20/11/2026: a unidade estará fechada, conforme comunicado oficial do Sesc PR publicado em 19/11/2026. O fechamento excepcional prevalece sobre os horários regulares e impede as atividades presenciais nessa data; não é um novo evento. Fonte: https://www.sescpr.com.br/2026/11/aviso-de-funcionamento-das-unidades-no-feriado-de-20-de-novembro/.",
     "activities": [
@@ -1928,10 +1928,10 @@
       {
         "id": "sesc-paco-da-liberdade--guardioes-acreditar-natal-2026",
         "title": "Os Guardiões do Acreditar — Natal no Paço 2026",
-        "description": "Espetáculo natalino na fachada do Sesc Paço da Liberdade, na Praça Generoso Marques, Centro de Curitiba/PR, de 1º a 7/12/2026, diariamente às 20h, precedido por apresentações musicais às 19h30. A montagem da Labirinto Produções reúne projeções, iluminação, música e artistas nas janelas e em frente ao prédio, contando uma jornada para recuperar o brilho da Estrela de Natal. Após cada sessão, o anúncio prevê fotografias com os personagens. O Paço participa mesmo durante a restauração; isso não confirma acesso irrestrito ao interior. A notícia não informa preço, retirada de ingresso, duração, regras para chuva, idade mínima ou estrutura para bebês e carrinhos. Considere o horário noturno e os estímulos de luz e som com crianças pequenas. Não há previsão de lotação nem garantia de tranquilidade.",
-        "updatedAt": "2026-11-13T17:48:09-03:00",
-        "checkedAt": "2026-11-13",
-        "url": "https://www.sescpr.com.br/2026/11/sesc-pr-promove-espetaculos-de-natal-projecoes-mapeadas-e-apresentacoes-culturais/",
+        "description": "Espetáculo natalino na fachada do Sesc Paço da Liberdade, na Praça Generoso Marques, Centro de Curitiba/PR, de 1º a 7/12/2026, diariamente às 20h, precedido por apresentações musicais às 19h30. A montagem da Labirinto Produções reúne projeções, iluminação, música e artistas nas janelas e em frente ao prédio, contando uma jornada para recuperar o brilho da Estrela de Natal. Após cada sessão, o anúncio prevê fotografias com os personagens. O Paço participa mesmo durante a restauração; isso não confirma acesso irrestrito ao interior. Atualização oficial de 02/12/2026 confirma entrada gratuita. A programação musical das 19h30 é da Bananeira Brass Band até 6/12 e da Banda Cucamonga em 7/12; as projeções começam às 20h. Retirada de ingresso, duração, regras para chuva, idade mínima e estrutura para bebês e carrinhos não foram esclarecidas. Considere o horário noturno e os estímulos de luz e som com crianças pequenas. Não há previsão de lotação nem garantia de tranquilidade.",
+        "updatedAt": "2026-12-05T17:51:03-03:00",
+        "checkedAt": "2026-12-05",
+        "url": "https://www.sescpr.com.br/2026/12/natal-no-paco-abre-programacao-natalina-do-sesc-em-todo-o-estado/",
         "kind": "event",
         "startsAt": "2026-12-01",
         "endsAt": "2026-12-07"
@@ -2012,6 +2012,17 @@
         "kind": "event",
         "startsAt": "2026-11-27",
         "endsAt": "2026-11-27"
+      },
+      {
+        "id": "sesc-paco-da-liberdade--labirinto-40-anos-2026-12-12",
+        "title": "Labirinto – A magia do tempo: 40 anos — 12 de dezembro de 2026",
+        "description": "Sessão gratuita do projeto Cinema ao Ar Livre Sesc no Sesc Paço da Liberdade, em Curitiba/PR, em 12/12/2026, com janela de programação das 19h às 21h30. Celebra os 40 anos do filme de fantasia Labirinto, de 1986, em parceria com a Fundação Cultural de Curitiba, ICAC e Cine Passeio. Endereço: Praça Generoso Marques, 189. O horário especial ultrapassa o encerramento regular de sábado da unidade; não significa abertura de todos os espaços internos. A janela anunciada não é a duração confirmada do filme. Considere o horário noturno e a temática de fantasia para crianças pequenas. A página não detalha dublagem ou legendas, retirada de ingresso, capacidade, regras para chuva, permanência de bebês, fraldário ou acesso com carrinho. Não há previsão de lotação nem garantia de tranquilidade.",
+        "url": "https://www.sescpr.com.br/atividade/labirinto-a-magia-do-tempo-12-12-2026-1900/",
+        "kind": "event",
+        "startsAt": "2026-12-12",
+        "endsAt": "2026-12-12",
+        "checkedAt": "2026-12-05",
+        "updatedAt": "2026-12-05T17:51:03-03:00"
       }
     ]
   },
@@ -2313,23 +2324,23 @@
     "area": "curitiba",
     "setting": "outdoor",
     "cost": "free",
-    "description": "ATENÇÃO — estreia adiada: o Curitiba Cult informou em 30/11/2026 que o Show de Águas — O Natal da Natureza, cuja estreia estava prevista para 02/12, foi adiado e terá nova data divulgada pela organização. Não considere confirmadas as sessões de 4 a 6/12 anteriormente anunciadas. O aviso não significa fechamento do Parque Tingui. A confirmação direta do adiamento pela organização não foi obtida nesta consulta. Fonte do alerta: https://curitibacult.com.br/natal-de-curitiba-tem-semana-de-estreias-com-bale-atracoes-da-disney-e-espetaculos-no-centro/. Parque de Curitiba/PR com apresentação natalina ao ar livre que combina teatro, dança, música, projeções e águas dançantes. Este cadastro registra sessões anunciadas, sem confirmar visitação a todas as estruturas do parque.",
-    "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/ensaios-a-todo-vapor-natal-de-curitiba-tera-365-sessoes-de-apresentacoes-artisticas/",
+    "description": "Parque de Curitiba/PR com espetáculo natalino ao ar livre que combina teatro, dança, música, projeções e águas luminosas sobre um palco flutuante no lago. Após o adiamento, a FCC anunciou em 04/12/2026 a estreia de O Natal da Natureza para 05/12, às 20h. O anúncio confirma a nova programação, não a realização efetiva de cada sessão.",
+    "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/espetaculo-natalino-em-palco-flutuante-e-aguas-luminosas-estreia-neste-sabado/",
     "checkedAt": "2026-11-18",
     "crowdNote": "Não há previsão de lotação verificada. Espetáculos natalinos podem concentrar público; entrada gratuita não significa pouco movimento.",
-    "logisticsNote": "ATENÇÃO — estreia adiada: o Curitiba Cult informou em 30/11/2026 que o Show de Águas — O Natal da Natureza, cuja estreia estava prevista para 02/12, foi adiado e terá nova data divulgada pela organização. Não considere confirmadas as sessões de 4 a 6/12 anteriormente anunciadas. O aviso não significa fechamento do Parque Tingui. A confirmação direta do adiamento pela organização não foi obtida nesta consulta. Fonte do alerta: https://curitibacult.com.br/natal-de-curitiba-tem-semana-de-estreias-com-bale-atracoes-da-disney-e-espetaculos-no-centro/. Endereço do espetáculo: Avenida Fredolin Wolf, 1870, São João, Curitiba/PR. Apresentações gratuitas às 20h. A fonte não informa duração, classificação etária, retirada de ingressos, política para chuva, acessibilidade do ponto de apresentação ou estrutura para bebês. Há luzes, projeções e música; a adequação sensorial para bebês não foi confirmada.",
-    "updatedAt": "2026-11-30T17:49:16-03:00",
+    "logisticsNote": "Atualização oficial de 04/12/2026: O Natal da Natureza tem estreia remarcada para 05/12/2026, às 20h, com temporada anunciada até 30/12, exceto terças-feiras. Entrada pela Rua Fredolin Wolf, junto ao lago do Parque Tingui, Curitiba/PR. O cadastro do primeiro fim de semana passa a representar 5 e 6/12; o anúncio anterior de 4/12 foi superado pelo adiamento. A gratuidade consta do anúncio oficial anterior. Duração, retirada de ingressos, política para chuva, classificação etária e estrutura para bebês e carrinhos continuam sem esclarecimento nesta atualização. Há teatro, música, projeções e jatos de água iluminados: considerar os estímulos e a proximidade do lago com crianças pequenas. Não há previsão de lotação. Fonte da remarcação: https://www.fundacaoculturaldecuritiba.com.br/noticias/espetaculo-natalino-em-palco-flutuante-e-aguas-luminosas-estreia-neste-sabado/",
+    "updatedAt": "2026-12-05T17:51:03-03:00",
     "activities": [
       {
         "id": "parque-tingui--natal-da-natureza-primeiro-fim-de-semana-2026-12-04",
         "title": "Natal da Natureza — primeiro fim de semana de 2026",
-        "description": "ATENÇÃO — estreia adiada: o Curitiba Cult informou em 30/11/2026 que o Show de Águas — O Natal da Natureza, cuja estreia estava prevista para 02/12, foi adiado e terá nova data divulgada pela organização. Não considere confirmadas as sessões de 4 a 6/12 anteriormente anunciadas. O aviso não significa fechamento do Parque Tingui. A confirmação direta do adiamento pela organização não foi obtida nesta consulta. Fonte do alerta: https://curitibacult.com.br/natal-de-curitiba-tem-semana-de-estreias-com-bale-atracoes-da-disney-e-espetaculos-no-centro/. Histórico do anúncio anterior: Show de Águas — O Natal da Natureza, gratuito no Parque Tingui, em Curitiba/PR, com 40 atores e bailarinos, luz, música, balé, teatro, projeções e águas dançantes. Este item reúne as sessões de 4, 5 e 6/12/2026, às 20h, primeiro fim de semana da temporada. A FCC anunciou apresentações de 2 a 30/12/2026, exceto terças-feiras; outras sessões não estão incluídas neste item. Endereço: Avenida Fredolin Wolf, 1870, São João. A notícia oficial de 18/11/2026 confirma datas, local, horário e gratuidade. Duração, classificação etária, regras de retirada de ingressos, política para chuva, fraldário e acesso com carrinho não informados. As luzes, projeções e música merecem atenção ao planejar com crianças pequenas; não foi confirmada adequação sensorial para bebês. Não há previsão de lotação e a gratuidade não indica tranquilidade.",
-        "updatedAt": "2026-11-30T17:49:16-03:00",
-        "checkedAt": "2026-11-30",
-        "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/ensaios-a-todo-vapor-natal-de-curitiba-tera-365-sessoes-de-apresentacoes-artisticas/",
+        "description": "REPROGRAMAÇÃO CONFIRMADA PELA FCC: em notícia de 04/12/2026, a organização remarcou a estreia de O Natal da Natureza para 05/12/2026, às 20h. Este item do primeiro fim de semana passa a cobrir somente 5 e 6/12/2026, às 20h, no Parque Tingui, Curitiba/PR, com entrada pela Rua Fredolin Wolf. São 40 atores e bailarinos em palco flutuante sobre o lago, com teatro, balé, música, projeções e águas luminosas. A temporada geral foi anunciada até 30/12, exceto terças-feiras; outras sessões não estão incluídas neste item. A realização efetiva e as condições de chuva não foram confirmadas. Gratuidade anunciada anteriormente; duração, retirada de ingressos, classificação etária, fraldário e circulação com carrinho não esclarecidos. Considere os estímulos sonoros e luminosos, o horário noturno e a proximidade do lago para crianças pequenas. Sem previsão de lotação. Histórico preservado: a previsão inicial incluía 4/12, posteriormente suspensa; o alerta de 30/11 registrou o adiamento antes da confirmação oficial da nova estreia. Fonte atual: https://www.fundacaoculturaldecuritiba.com.br/noticias/espetaculo-natalino-em-palco-flutuante-e-aguas-luminosas-estreia-neste-sabado/",
+        "updatedAt": "2026-12-05T17:51:03-03:00",
+        "checkedAt": "2026-12-05",
+        "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/espetaculo-natalino-em-palco-flutuante-e-aguas-luminosas-estreia-neste-sabado/",
         "kind": "event",
-        "startsAt": null,
-        "endsAt": null
+        "startsAt": "2026-12-05",
+        "endsAt": "2026-12-06"
       }
     ]
   },
