@@ -1365,7 +1365,7 @@
     "checkedAt": "2026-10-11",
     "crowdNote": "Não há previsão de movimento verificada. Gratuidade e inscrição não garantem ambiente tranquilo. Oficinas abertas podem depender de materiais disponíveis na chegada.",
     "logisticsNote": "A ficha oficial da FCC informa Rua Mateus Leme, 4700, São Lourenço. A oficina Criando Um Parque São Lourenço acontece em 11/10/2026, das 10h às 14h, gratuitamente e sem inscrição. O ponto exato da atividade dentro do Memorial não foi especificado. Fraldário, acesso com carrinho e regras específicas para bebês não foram verificados. A visitação regular e as visitas mediadas têm regras próprias; não transferir a dispensa de inscrição da oficina para outros programas. Visitas mediadas gratuitas aos sábados, às 11h, anunciadas pelo próprio Memorial em 29/9/2026 e reiteradas na programação de outubro publicada em 8/10. A programação mais recente orienta inscrição via ZET pelo link da bio; vagas não verificadas. Não confundir com visitas acompanhadas de oficina para grupos de 10 a 40 pessoas, agendadas de quarta a sexta. Atualização para novembro de 2026: o anúncio oficial de 29/10 confirma visitas mediadas gratuitas, de classificação livre, todos os sábados do mês às 11h, com inscrição no Guia Curitiba. Essa orientação mais recente substitui a indicação de inscrição via ZET para estas sessões. O Guia Curitiba não pôde ser acessado na consulta de 1/11; vagas não confirmadas. As oficinas de modelagem em argila das 10h30 têm inscrição própria e não estão automaticamente incluídas na visita. Fonte: https://www.instagram.com/memorialparanista/p/DfGIzGWI0jH/",
-    "updatedAt": "2026-12-04T17:48:41-03:00",
+    "updatedAt": "2026-12-06T17:49:01-03:00",
     "activities": [
       {
         "id": "memorial-paranista--criando-um-parque-sao-lourenco-2026-10-11",
@@ -1509,6 +1509,39 @@
         "endsAt": "2026-12-19",
         "checkedAt": "2026-12-04",
         "updatedAt": "2026-12-04T17:48:41-03:00"
+      },
+      {
+        "id": "memorial-paranista--enfeites-natalinos-2026-12-09",
+        "title": "Oficina de enfeites natalinos — 9 de dezembro de 2026",
+        "description": "Oficina gratuita no Memorial Paranista, em Curitiba/PR, em 09/12/2026, das 10h30 às 12h30. Propõe modelar peças em cerâmica fria inspiradas na Capirena e no esquilo Maxx, com pintura e finalização das criações. Endereço: Rua Mateus Leme, 4700, São Lourenço. Inscrições anunciadas pelo Guia Curitiba a partir de 28/11, às 12h; o portal retornou bloqueio de acesso nesta consulta, portanto não há confirmação de vagas. A notícia oficial de 04/12/2026 não estabelece idade mínima para participação prática, nem condições para bebês acompanhantes, carrinhos ou fraldário. Não presumir adequação a bebês. Não há previsão de lotação; inscrição e gratuidade não garantem tranquilidade. Esta ficha corresponde somente à sessão indicada.",
+        "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/memorial-paranista-promove-oficinas-de-natal-com-atividades-para-adultos-e-criancas/",
+        "kind": "event",
+        "startsAt": "2026-12-09",
+        "endsAt": "2026-12-09",
+        "checkedAt": "2026-12-06",
+        "updatedAt": "2026-12-06T17:49:01-03:00"
+      },
+      {
+        "id": "memorial-paranista--enfeites-natalinos-2026-12-10",
+        "title": "Oficina de enfeites natalinos — 10 de dezembro de 2026",
+        "description": "Oficina gratuita no Memorial Paranista, em Curitiba/PR, em 10/12/2026, das 10h30 às 12h30. Propõe modelar peças em cerâmica fria inspiradas na Capirena e no esquilo Maxx, com pintura e finalização das criações. Endereço: Rua Mateus Leme, 4700, São Lourenço. Inscrições anunciadas pelo Guia Curitiba a partir de 28/11, às 12h; o portal retornou bloqueio de acesso nesta consulta, portanto não há confirmação de vagas. A notícia oficial de 04/12/2026 não estabelece idade mínima para participação prática, nem condições para bebês acompanhantes, carrinhos ou fraldário. Não presumir adequação a bebês. Não há previsão de lotação; inscrição e gratuidade não garantem tranquilidade. Esta ficha corresponde somente à sessão indicada.",
+        "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/memorial-paranista-promove-oficinas-de-natal-com-atividades-para-adultos-e-criancas/",
+        "kind": "event",
+        "startsAt": "2026-12-10",
+        "endsAt": "2026-12-10",
+        "checkedAt": "2026-12-06",
+        "updatedAt": "2026-12-06T17:49:01-03:00"
+      },
+      {
+        "id": "memorial-paranista--enfeites-natalinos-2026-12-11",
+        "title": "Oficina de enfeites natalinos — 11 de dezembro de 2026",
+        "description": "Oficina gratuita no Memorial Paranista, em Curitiba/PR, em 11/12/2026, das 10h30 às 12h30. Propõe modelar peças em cerâmica fria inspiradas na Capirena e no esquilo Maxx, com pintura e finalização das criações. Endereço: Rua Mateus Leme, 4700, São Lourenço. Inscrições anunciadas pelo Guia Curitiba a partir de 28/11, às 12h; o portal retornou bloqueio de acesso nesta consulta, portanto não há confirmação de vagas. A notícia oficial de 04/12/2026 não estabelece idade mínima para participação prática, nem condições para bebês acompanhantes, carrinhos ou fraldário. Não presumir adequação a bebês. Não há previsão de lotação; inscrição e gratuidade não garantem tranquilidade. Esta ficha corresponde somente à sessão indicada.",
+        "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/memorial-paranista-promove-oficinas-de-natal-com-atividades-para-adultos-e-criancas/",
+        "kind": "event",
+        "startsAt": "2026-12-11",
+        "endsAt": "2026-12-11",
+        "checkedAt": "2026-12-06",
+        "updatedAt": "2026-12-06T17:49:01-03:00"
       }
     ]
   },
@@ -2329,7 +2362,7 @@
     "checkedAt": "2026-11-18",
     "crowdNote": "Não há previsão de lotação verificada. Espetáculos natalinos podem concentrar público; entrada gratuita não significa pouco movimento.",
     "logisticsNote": "Atualização oficial de 04/12/2026: O Natal da Natureza tem estreia remarcada para 05/12/2026, às 20h, com temporada anunciada até 30/12, exceto terças-feiras. Entrada pela Rua Fredolin Wolf, junto ao lago do Parque Tingui, Curitiba/PR. O cadastro do primeiro fim de semana passa a representar 5 e 6/12; o anúncio anterior de 4/12 foi superado pelo adiamento. A gratuidade consta do anúncio oficial anterior. Duração, retirada de ingressos, política para chuva, classificação etária e estrutura para bebês e carrinhos continuam sem esclarecimento nesta atualização. Há teatro, música, projeções e jatos de água iluminados: considerar os estímulos e a proximidade do lago com crianças pequenas. Não há previsão de lotação. Fonte da remarcação: https://www.fundacaoculturaldecuritiba.com.br/noticias/espetaculo-natalino-em-palco-flutuante-e-aguas-luminosas-estreia-neste-sabado/",
-    "updatedAt": "2026-12-05T17:51:03-03:00",
+    "updatedAt": "2026-12-06T17:49:01-03:00",
     "activities": [
       {
         "id": "parque-tingui--natal-da-natureza-primeiro-fim-de-semana-2026-12-04",
@@ -2341,6 +2374,28 @@
         "kind": "event",
         "startsAt": "2026-12-05",
         "endsAt": "2026-12-06"
+      },
+      {
+        "id": "parque-tingui--natal-da-natureza-2026-12-12",
+        "title": "O Natal da Natureza — 12 de dezembro de 2026",
+        "description": "Sessão de O Natal da Natureza no Parque Tingui, Curitiba/PR, prevista para 12/12/2026, às 20h, conforme a temporada anunciada pela FCC de 5 a 30/12, exceto terças-feiras. Entrada pela Rua Fredolin Wolf, junto ao lago. A montagem reúne 40 atores e bailarinos em palco flutuante, teatro, música, balé, projeções e jatos de água iluminados. Esta ficha cobre apenas a sessão indicada; preserva-se separadamente o histórico do primeiro fim de semana e do adiamento da estreia. A notícia consultada não detalha cobrança, retirada de ingressos, duração, regras para chuva, classificação etária ou estrutura para bebês, fraldário e carrinhos. A gratuidade do programa consta do cadastro anterior, mas não foi reconfirmada nesta notícia. Considere o horário noturno, os estímulos de luz e som e a proximidade do lago com crianças pequenas. A programação anunciada não confirma realização efetiva nem disponibilidade; não há previsão de lotação ou garantia de tranquilidade.",
+        "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/espetaculo-natalino-em-palco-flutuante-e-aguas-luminosas-estreia-neste-sabado/",
+        "kind": "event",
+        "startsAt": "2026-12-12",
+        "endsAt": "2026-12-12",
+        "checkedAt": "2026-12-06",
+        "updatedAt": "2026-12-06T17:49:01-03:00"
+      },
+      {
+        "id": "parque-tingui--natal-da-natureza-2026-12-13",
+        "title": "O Natal da Natureza — 13 de dezembro de 2026",
+        "description": "Sessão de O Natal da Natureza no Parque Tingui, Curitiba/PR, prevista para 13/12/2026, às 20h, conforme a temporada anunciada pela FCC de 5 a 30/12, exceto terças-feiras. Entrada pela Rua Fredolin Wolf, junto ao lago. A montagem reúne 40 atores e bailarinos em palco flutuante, teatro, música, balé, projeções e jatos de água iluminados. Esta ficha cobre apenas a sessão indicada; preserva-se separadamente o histórico do primeiro fim de semana e do adiamento da estreia. A notícia consultada não detalha cobrança, retirada de ingressos, duração, regras para chuva, classificação etária ou estrutura para bebês, fraldário e carrinhos. A gratuidade do programa consta do cadastro anterior, mas não foi reconfirmada nesta notícia. Considere o horário noturno, os estímulos de luz e som e a proximidade do lago com crianças pequenas. A programação anunciada não confirma realização efetiva nem disponibilidade; não há previsão de lotação ou garantia de tranquilidade.",
+        "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/espetaculo-natalino-em-palco-flutuante-e-aguas-luminosas-estreia-neste-sabado/",
+        "kind": "event",
+        "startsAt": "2026-12-13",
+        "endsAt": "2026-12-13",
+        "checkedAt": "2026-12-06",
+        "updatedAt": "2026-12-06T17:49:01-03:00"
       }
     ]
   },
