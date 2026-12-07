@@ -2535,7 +2535,7 @@
     "checkedAt": "2026-12-04",
     "crowdNote": "Não há previsão de lotação verificada. A oficina de bolachas tem 40 vagas por sessão, preenchidas por ordem de chegada; gratuidade não garante tranquilidade ou vaga.",
     "logisticsNote": "Oratório de Bach/Casa do Pão de Mel: Rua Nicolo Paganini, s/n, Vista Alegre. Casa Encantada: Rua Schumann, 279, Vista Alegre. A programação natalina anunciada vai de 28/11 a 23/12/2026. Os horários da oficina e da contação são diferentes; sessões escolares não são abertas às famílias. A fonte não informa idade mínima, fraldário, percurso acessível com carrinho nem condições para bebês.",
-    "updatedAt": "2026-12-04T17:48:41-03:00",
+    "updatedAt": "2026-12-07T17:48:36-03:00",
     "activities": [
       {
         "id": "bosque-alemao--bolachas-decoradas-natal-2026",
@@ -2569,6 +2569,28 @@
         "endsAt": "2026-12-06",
         "checkedAt": "2026-12-04",
         "updatedAt": "2026-12-04T17:48:41-03:00"
+      },
+      {
+        "id": "bosque-alemao--historias-casa-encantada-2026-12-12",
+        "title": "Histórias na Casa Encantada — 12 de dezembro de 2026",
+        "description": "Contação de histórias com as bruxinhas da Casa Encantada, no Bosque Alemão, Curitiba/PR, em 12/12/2026, às 10h, 11h, 14h e 16h, para o público geral. Sessões gratuitas da programação natalina; esta ficha registra apenas este dia do fim de semana. Local: Rua Schumann, 279, Vista Alegre. A fonte não informa duração, capacidade, reserva, idade mínima nem condições específicas para bebês ou carrinhos. Não há previsão de lotação. Atenção à programação dos dias úteis: de 1 a 18/12, as sessões diurnas de terça a sexta são exclusivas para escolas; a sessão das 19h é para o público geral. A Casa Encantada fecha às segundas-feiras.",
+        "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/bosque-alemao-entra-na-programacao-com-decoracao-de-bolachas-e-historias-de-bruxinhas/",
+        "kind": "event",
+        "startsAt": "2026-12-12",
+        "endsAt": "2026-12-12",
+        "checkedAt": "2026-12-07",
+        "updatedAt": "2026-12-07T17:48:36-03:00"
+      },
+      {
+        "id": "bosque-alemao--historias-casa-encantada-2026-12-13",
+        "title": "Histórias na Casa Encantada — 13 de dezembro de 2026",
+        "description": "Contação de histórias com as bruxinhas da Casa Encantada, no Bosque Alemão, Curitiba/PR, em 13/12/2026, às 10h, 11h, 14h e 16h, para o público geral. Sessões gratuitas da programação natalina; esta ficha registra apenas este dia do fim de semana. Local: Rua Schumann, 279, Vista Alegre. A fonte não informa duração, capacidade, reserva, idade mínima nem condições específicas para bebês ou carrinhos. Não há previsão de lotação. Atenção à programação dos dias úteis: de 1 a 18/12, as sessões diurnas de terça a sexta são exclusivas para escolas; a sessão das 19h é para o público geral. A Casa Encantada fecha às segundas-feiras.",
+        "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/bosque-alemao-entra-na-programacao-com-decoracao-de-bolachas-e-historias-de-bruxinhas/",
+        "kind": "event",
+        "startsAt": "2026-12-13",
+        "endsAt": "2026-12-13",
+        "checkedAt": "2026-12-07",
+        "updatedAt": "2026-12-07T17:48:36-03:00"
       }
     ]
   }
