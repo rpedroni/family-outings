@@ -1844,7 +1844,7 @@
     "description": "Espaço cultural no Centro de Curitiba/PR com cinema, narração de histórias e visitas mediadas ao patrimônio. As atividades regulares cadastradas são gratuitas e têm regras próprias de agendamento; a visita patrimonial depende de confirmação. A programação também inclui espetáculo natalino ao ar livre, na fachada, com entrada gratuita confirmada pelo Sesc; regras de retirada de ingresso e disponibilidade não foram esclarecidas.",
     "url": "https://www.sescpr.com.br/unidade/sesc-paco-da-liberdade/",
     "checkedAt": "2026-10-20",
-    "updatedAt": "2026-12-05T17:51:03-03:00",
+    "updatedAt": "2026-12-08T17:49:38-03:00",
     "crowdNote": "Não há previsão de movimento verificada. A Hora do Conto anuncia 10 vagas, sem confirmação de disponibilidade; não extrapolar essa capacidade para o cinema ou para toda a unidade.",
     "logisticsNote": "Praça Generoso Marques, 189, Curitiba/PR. A unidade informa terça a sexta das 10h às 21h, sábados das 10h às 17h45 e domingos e feriados das 11h às 17h. Esses são horários da unidade, não sessões contínuas das atividades. Hora do Conto na biblioteca, mediante agendamento; cinema no CinePensamento. Fraldário, circulação com carrinho e regras para bebês não verificados. A visita patrimonial exige confirmação prévia e tem mínimo de três e máximo de 25 participantes por horário. A página apresenta divergência entre os horários do serviço e do formulário; confira os detalhes na atividade e aguarde a confirmação antes de organizar o deslocamento. Atenção ao feriado de 20/11/2026: a unidade estará fechada, conforme comunicado oficial do Sesc PR publicado em 19/11/2026. O fechamento excepcional prevalece sobre os horários regulares e impede as atividades presenciais nessa data; não é um novo evento. Fonte: https://www.sescpr.com.br/2026/11/aviso-de-funcionamento-das-unidades-no-feriado-de-20-de-novembro/.",
     "activities": [
@@ -2056,6 +2056,28 @@
         "endsAt": "2026-12-12",
         "checkedAt": "2026-12-05",
         "updatedAt": "2026-12-05T17:51:03-03:00"
+      },
+      {
+        "id": "sesc-paco-da-liberdade--brincadeiras-populares-2026-12-19",
+        "title": "Oficina de brincadeiras populares — 19 de dezembro de 2026",
+        "description": "Vivência gratuita de brincadeiras do patrimônio cultural brasileiro com a Cia Nove, em Curitiba/PR, em 19/12/2026, das 14h30 às 17h. A proposta reúne diferentes gerações, com arte-educadores, convivência e práticas lúdicas da cultura popular; o anúncio se dirige a todas as idades. Acontece em frente ao Sesc Paço da Liberdade, na Praça Generoso Marques; em caso de chuva, será transferida para dentro da unidade. Referência: Praça Generoso Marques, 189. A página não esclarece inscrição, capacidade, disponibilidade de lugares, participação específica de bebês, fraldário ou circulação com carrinho. Todas as idades não significa que cada brincadeira seja adequada a bebês. Não há previsão de lotação; gratuidade não garante tranquilidade.",
+        "url": "https://www.sescpr.com.br/atividade/oficina-de-brincadeiras-populares-19-12-2026-1430/",
+        "kind": "event",
+        "startsAt": "2026-12-19",
+        "endsAt": "2026-12-19",
+        "updatedAt": "2026-12-08T17:49:38-03:00",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "id": "sesc-paco-da-liberdade--stop-motion-criancas-2027-01-23",
+        "title": "Tudo se move: Stop Motion para crianças e responsáveis — 23 de janeiro de 2027",
+        "description": "Oficina gratuita de animação no Centro de Informação Digital do Sesc Paço da Liberdade, em Curitiba/PR, em 23/01/2027, das 10h às 17h, com intervalo de almoço das 12h às 13h. Propõe construir personagens e cenários e criar pequenas narrativas com fotografias em sequência. Esta sessão é destinada a crianças e seus responsáveis; a sessão de 16/01 é para jovens e adultos e não deve ser confundida com a infantil. É necessário cadastro no Sesc, que pode ser feito no dia, conforme o serviço oficial. A fonte não informa idade mínima numérica, limite de vagas, disponibilidade ou necessidade de inscrição adicional; não presumir participação de bebês nem vaga garantida. Considere a longa jornada para crianças pequenas. Alimentação, fraldário e circulação com carrinho não esclarecidos. Endereço: Praça Generoso Marques, 189. Não há previsão de lotação nem garantia de tranquilidade.",
+        "url": "https://www.sescpr.com.br/atividade/oficina-tudo-se-move-introducao-ao-stop-motion/",
+        "kind": "event",
+        "startsAt": "2027-01-23",
+        "endsAt": "2027-01-23",
+        "updatedAt": "2026-12-08T17:49:38-03:00",
+        "checkedAt": "2026-12-08"
       }
     ]
   },
