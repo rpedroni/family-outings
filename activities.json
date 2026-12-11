@@ -1855,7 +1855,7 @@
     "description": "Espaço cultural no Centro de Curitiba/PR com cinema, narração de histórias e visitas mediadas ao patrimônio. As atividades regulares cadastradas são gratuitas e têm regras próprias de agendamento; a visita patrimonial depende de confirmação. A programação também inclui espetáculo natalino ao ar livre, na fachada, com entrada gratuita confirmada pelo Sesc; regras de retirada de ingresso e disponibilidade não foram esclarecidas.",
     "url": "https://www.sescpr.com.br/unidade/sesc-paco-da-liberdade/",
     "checkedAt": "2026-10-20",
-    "updatedAt": "2026-12-10T17:51:48-03:00",
+    "updatedAt": "2026-12-11T17:48:40-03:00",
     "crowdNote": "Não há previsão de movimento verificada. A Hora do Conto anuncia 10 vagas, sem confirmação de disponibilidade; não extrapolar essa capacidade para o cinema ou para toda a unidade.",
     "logisticsNote": "Praça Generoso Marques, 189, Curitiba/PR. A unidade informa terça a sexta das 10h às 21h, sábados das 10h às 17h45 e domingos e feriados das 11h às 17h. Esses são horários da unidade, não sessões contínuas das atividades. Hora do Conto na biblioteca, mediante agendamento; cinema no CinePensamento. Fraldário, circulação com carrinho e regras para bebês não verificados. A visita patrimonial exige confirmação prévia e tem mínimo de três e máximo de 25 participantes por horário. A página apresenta divergência entre os horários do serviço e do formulário; confira os detalhes na atividade e aguarde a confirmação antes de organizar o deslocamento. Atenção ao feriado de 20/11/2026: a unidade estará fechada, conforme comunicado oficial do Sesc PR publicado em 19/11/2026. O fechamento excepcional prevalece sobre os horários regulares e impede as atividades presenciais nessa data; não é um novo evento. Fonte: https://www.sescpr.com.br/2026/11/aviso-de-funcionamento-das-unidades-no-feriado-de-20-de-novembro/.",
     "activities": [
@@ -2111,6 +2111,28 @@
         "kind": "event",
         "startsAt": "2027-01-28",
         "endsAt": "2027-01-28"
+      },
+      {
+        "id": "sesc-paco-da-liberdade--coral-nhee-pora-2026-12-19",
+        "title": "Coral Nhee Porã — 19 de dezembro de 2026",
+        "description": "Apresentação gratuita do Coral Nhee Porã, da aldeia Tekoa Takuaty, de Paranaguá/PR, no Sesc Paço da Liberdade, em Curitiba/PR, em 19/12/2026, das 13h às 14h. O grupo reúne diferentes gerações e compartilha cantos tradicionais da cultura Guarani Mbya, transmitidos em línguas nativas. Não é anunciado como espetáculo especificamente infantil. A página não informa idade mínima, inscrição, retirada de ingresso, capacidade ou disponibilidade de lugares; regras para bebês, fraldário, circulação com carrinho e intensidade sonora também não foram esclarecidas. Endereço: Praça Generoso Marques, 189. Não há previsão de lotação; gratuidade não garante tranquilidade.",
+        "url": "https://www.sescpr.com.br/atividade/apresentacao-do-coral-nhee-pora-19-12-2026-1300/",
+        "kind": "event",
+        "startsAt": "2026-12-19",
+        "endsAt": "2026-12-19",
+        "checkedAt": "2026-12-11",
+        "updatedAt": "2026-12-11T17:48:40-03:00"
+      },
+      {
+        "id": "sesc-paco-da-liberdade--patrimonio-narrativa-oral-2026-12-17",
+        "title": "Patrimônio imaterial e narrativa oral — 17 de dezembro de 2026",
+        "description": "Oficina gratuita com Vinicius Mazzon no Sesc Paço da Liberdade, em Curitiba/PR, em 17/12/2026, das 14h às 17h. Propõe escutar e compartilhar histórias, causos e memórias pessoais, explorando como saberes e narrativas são transmitidos entre gerações. A página oferece formulário de pré-inscrição; vagas e confirmação de participação não foram verificadas. Não é anunciada como oficina especificamente infantil e não informa idade mínima: confirme a participação de crianças pequenas antes de organizar a ida e considere a duração de três horas. Regras para bebês acompanhantes, fraldário e circulação com carrinho não esclarecidas. Endereço: Praça Generoso Marques, 189. Não há previsão de lotação nem garantia de ambiente tranquilo.",
+        "url": "https://www.sescpr.com.br/atividade/oficina-patrimonio-imaterial-e-narrativa-oral-17-12-2026-1400/",
+        "kind": "event",
+        "startsAt": "2026-12-17",
+        "endsAt": "2026-12-17",
+        "checkedAt": "2026-12-11",
+        "updatedAt": "2026-12-11T17:48:40-03:00"
       }
     ]
   },
