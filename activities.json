@@ -1855,7 +1855,7 @@
     "description": "Espaço cultural no Centro de Curitiba/PR com cinema, narração de histórias e visitas mediadas ao patrimônio. As atividades regulares cadastradas são gratuitas e têm regras próprias de agendamento; a visita patrimonial depende de confirmação. A programação também inclui espetáculo natalino ao ar livre, na fachada, com entrada gratuita confirmada pelo Sesc; regras de retirada de ingresso e disponibilidade não foram esclarecidas.",
     "url": "https://www.sescpr.com.br/unidade/sesc-paco-da-liberdade/",
     "checkedAt": "2026-10-20",
-    "updatedAt": "2026-12-11T17:48:40-03:00",
+    "updatedAt": "2026-12-12T17:49:58-03:00",
     "crowdNote": "Não há previsão de movimento verificada. A Hora do Conto anuncia 10 vagas, sem confirmação de disponibilidade; não extrapolar essa capacidade para o cinema ou para toda a unidade.",
     "logisticsNote": "Praça Generoso Marques, 189, Curitiba/PR. A unidade informa terça a sexta das 10h às 21h, sábados das 10h às 17h45 e domingos e feriados das 11h às 17h. Esses são horários da unidade, não sessões contínuas das atividades. Hora do Conto na biblioteca, mediante agendamento; cinema no CinePensamento. Fraldário, circulação com carrinho e regras para bebês não verificados. A visita patrimonial exige confirmação prévia e tem mínimo de três e máximo de 25 participantes por horário. A página apresenta divergência entre os horários do serviço e do formulário; confira os detalhes na atividade e aguarde a confirmação antes de organizar o deslocamento. Atenção ao feriado de 20/11/2026: a unidade estará fechada, conforme comunicado oficial do Sesc PR publicado em 19/11/2026. O fechamento excepcional prevalece sobre os horários regulares e impede as atividades presenciais nessa data; não é um novo evento. Fonte: https://www.sescpr.com.br/2026/11/aviso-de-funcionamento-das-unidades-no-feriado-de-20-de-novembro/.",
     "activities": [
@@ -2133,6 +2133,39 @@
         "endsAt": "2026-12-17",
         "checkedAt": "2026-12-11",
         "updatedAt": "2026-12-11T17:48:40-03:00"
+      },
+      {
+        "id": "sesc-paco-da-liberdade--imagens-anaglifo-2027-02-04",
+        "title": "Imagens em outra dimensão: efeito anáglifo — 4 de fevereiro de 2027",
+        "description": "Oficina gratuita no Sesc Paço da Liberdade, em Curitiba/PR, em 04/02/2027, das 13h às 16h30. Propõe recorte, colagem e sobreposição de cores para criar imagens que parecem tridimensionais quando observadas com filtros vermelhos e azuis, usando recursos analógicos. É necessário cadastro no Sesc, que pode ser feito no dia; isso não comprova vaga disponível. A página não informa idade mínima nem apresenta a oficina como exclusiva para crianças: confirme a participação de crianças pequenas antes de organizar a visita. Permanência de bebês acompanhantes, fraldário e circulação com carrinho não foram esclarecidos. Local: Centro de Informação Digital, Praça Generoso Marques, 189. Não há previsão de lotação verificada.",
+        "url": "https://www.sescpr.com.br/atividade/oficina-imagens-em-outra-dimensao-experimentacao-com-efeito-anaglifo-04-02-2027-1300/",
+        "kind": "event",
+        "startsAt": "2027-02-04",
+        "endsAt": "2027-02-04",
+        "checkedAt": "2026-12-12",
+        "updatedAt": "2026-12-12T17:49:58-03:00"
+      },
+      {
+        "id": "sesc-paco-da-liberdade--mascaras-eva-2027-02-18",
+        "title": "Construção e customização de máscaras em EVA — 18 de fevereiro de 2027",
+        "description": "Encontro da oficina gratuita de cosplay no Sesc Paço da Liberdade, em Curitiba/PR, em 18/02/2027, das 19h às 21h. A proposta trabalha criação de personagens, moldes, montagem, modelagem e customização de máscaras em EVA. O operador também lista encontro em 25/02, das 14h às 16h; não esclarece se os encontros são independentes ou se é necessário participar de ambos. É exigido cadastro no Sesc, possível no dia, sem confirmação de vagas. A página não informa idade mínima nem anuncia turma especificamente infantil: confirme a participação de crianças pequenas e as condições para bebês acompanhantes. Fraldário e acesso com carrinho não verificados. Local: Centro de Informação Digital, Praça Generoso Marques, 189. Não há estimativa de movimento; gratuidade não garante tranquilidade.",
+        "url": "https://www.sescpr.com.br/atividade/oficina-cosplay-construcao-e-customizacao-de-mascaras-em-eva/",
+        "kind": "event",
+        "startsAt": "2027-02-18",
+        "endsAt": "2027-02-18",
+        "checkedAt": "2026-12-12",
+        "updatedAt": "2026-12-12T17:49:58-03:00"
+      },
+      {
+        "id": "sesc-paco-da-liberdade--mascaras-eva-2027-02-25",
+        "title": "Construção e customização de máscaras em EVA — 25 de fevereiro de 2027",
+        "description": "Encontro da oficina gratuita de cosplay no Sesc Paço da Liberdade, em Curitiba/PR, em 25/02/2027, das 14h às 16h. A proposta trabalha criação de personagens, moldes, montagem, modelagem e customização de máscaras em EVA. O operador também lista encontro em 18/02, das 19h às 21h; não esclarece se os encontros são independentes ou se é necessário participar de ambos. É exigido cadastro no Sesc, possível no dia, sem confirmação de vagas. A página não informa idade mínima nem anuncia turma especificamente infantil: confirme a participação de crianças pequenas e as condições para bebês acompanhantes. Fraldário e acesso com carrinho não verificados. Local: Centro de Informação Digital, Praça Generoso Marques, 189. Não há estimativa de movimento; gratuidade não garante tranquilidade.",
+        "url": "https://www.sescpr.com.br/atividade/oficina-cosplay-construcao-e-customizacao-de-mascaras-em-eva/",
+        "kind": "event",
+        "startsAt": "2027-02-25",
+        "endsAt": "2027-02-25",
+        "checkedAt": "2026-12-12",
+        "updatedAt": "2026-12-12T17:49:58-03:00"
       }
     ]
   },
