@@ -986,7 +986,7 @@
     "checkedAt": "2026-10-01",
     "crowdNote": "Não há previsão de lotação verificada. A gratuidade não garante pouco movimento; apresentações podem concentrar público.",
     "logisticsNote": "Rua Oswaldo Maciel, 97, Taboão. A apresentação de 03/10/2026 é gratuita e ao ar livre. A notícia não informa duração, política para chuva, reserva ou classificação etária. Estrutura para bebês e acessibilidade do ponto de apresentação não verificadas.",
-    "updatedAt": "2026-10-01T17:51:26-03:00",
+    "updatedAt": "2026-12-16T17:50:55-03:00",
     "activities": [
       {
         "id": "parque-tangua--festival-primavera-bananeira-2026-10-03",
@@ -998,6 +998,17 @@
         "kind": "event",
         "startsAt": "2026-10-03",
         "endsAt": "2026-10-03"
+      },
+      {
+        "id": "parque-tangua--natal-apoteotico-2026-12-17",
+        "title": "Natal Apoteótico no Parque Tanguá — 17 a 23 de dezembro de 2026",
+        "description": "Espetáculo gratuito no Parque Tanguá, Curitiba/PR, de 17 a 23/12/2026, às 19h30, conforme cartaz oficial da FCC publicado em 15/12/2026. A publicação confirma nome, local, período e horário, mas não detalha duração, classificação etária, retirada de ingressos, condições para chuva, estrutura para bebês, fraldário ou acesso com carrinho. Não há previsão de lotação; uma apresentação noturna de Natal não é opção comprovadamente tranquila. A fotografia do cartaz não comprova efeitos pirotécnicos nem condições das futuras sessões. Programação sujeita a alterações.",
+        "url": "https://www.instagram.com/fcccuritiba/p/Dg-rZCKJRPH/",
+        "kind": "event",
+        "startsAt": "2026-12-17",
+        "endsAt": "2026-12-23",
+        "checkedAt": "2026-12-16",
+        "updatedAt": "2026-12-16T17:50:55-03:00"
       }
     ]
   },
@@ -2444,7 +2455,7 @@
     "checkedAt": "2026-11-18",
     "crowdNote": "Não há previsão de lotação verificada. Espetáculos natalinos podem concentrar público; entrada gratuita não significa pouco movimento.",
     "logisticsNote": "Praça Santos Andrade, Centro de Curitiba/PR, com dois palcos distintos: Abrace o Mundo diante das escadarias da UFPR, às 20h; A Inesquecível Fábrica de Emoções diante do Teatro Guaíra, às 21h. A gratuidade confirmada na notícia de 18/11 refere-se a Abrace o Mundo. O comunicado de 26/11 não explicita cobrança ou retirada de ingressos para Fábrica de Emoções. As folgas também diferem: Abrace o Mundo não acontece às quartas; Fábrica de Emoções não acontece às terças. Duração, classificação etária, política para chuva, fraldário e condições para carrinhos não informados. Fonte da distinção entre palcos e horários: https://www.fundacaoculturaldecuritiba.com.br/noticias/praca-santos-andrade-tem-dois-grandes-espetaculos-que-podem-ser-vistos-na-mesma-noite/",
-    "updatedAt": "2026-11-26T17:53:37-03:00",
+    "updatedAt": "2026-12-16T17:50:55-03:00",
     "activities": [
       {
         "id": "praca-santos-andrade--abrace-o-mundo-primeiro-fim-de-semana-2026-11-27",
@@ -2467,6 +2478,17 @@
         "kind": "event",
         "startsAt": "2026-11-27",
         "endsAt": "2026-11-29"
+      },
+      {
+        "id": "praca-santos-andrade--maos-natalinas-2026-12-20",
+        "title": "Mãos Natalinas na Casa do Papai Noel — 20 de dezembro de 2026",
+        "description": "Apresentação gratuita do espetáculo em Libras Mãos Natalinas em 20/12/2026, às 17h, na Casa do Papai Noel da Praça Santos Andrade, Curitiba/PR. Local e horário constam do cartaz oficial da FCC publicado em 15/12. Esta sessão é distinta das apresentações das 11h e 13h no Teatro do Memorial; não se deslocar para o Memorial para a sessão das 17h. O cartaz não informa duração, retirada de ingressos, classificação etária, narração em português nesta sessão, estrutura para bebês ou acesso com carrinho. Não há previsão de lotação nem garantia de ambiente silencioso. Programação sujeita a alterações; condições para chuva não esclarecidas.",
+        "url": "https://www.instagram.com/fcccuritiba/p/Dg-rZCKJRPH/",
+        "kind": "event",
+        "startsAt": "2026-12-20",
+        "endsAt": "2026-12-20",
+        "checkedAt": "2026-12-16",
+        "updatedAt": "2026-12-16T17:50:55-03:00"
       }
     ]
   },
@@ -2482,8 +2504,8 @@
     "url": "https://www.fundacaoculturaldecuritiba.com.br/noticias/espetaculo-natalino-em-palco-flutuante-e-aguas-luminosas-estreia-neste-sabado/",
     "checkedAt": "2026-11-18",
     "crowdNote": "Não há previsão de lotação verificada. Espetáculos natalinos podem concentrar público; entrada gratuita não significa pouco movimento.",
-    "logisticsNote": "Atualização oficial de 04/12/2026: O Natal da Natureza tem estreia remarcada para 05/12/2026, às 20h, com temporada anunciada até 30/12, exceto terças-feiras. Entrada pela Rua Fredolin Wolf, junto ao lago do Parque Tingui, Curitiba/PR. O cadastro do primeiro fim de semana passa a representar 5 e 6/12; o anúncio anterior de 4/12 foi superado pelo adiamento. A gratuidade consta do anúncio oficial anterior. Duração, retirada de ingressos, política para chuva, classificação etária e estrutura para bebês e carrinhos continuam sem esclarecimento nesta atualização. Há teatro, música, projeções e jatos de água iluminados: considerar os estímulos e a proximidade do lago com crianças pequenas. Não há previsão de lotação. Fonte da remarcação: https://www.fundacaoculturaldecuritiba.com.br/noticias/espetaculo-natalino-em-palco-flutuante-e-aguas-luminosas-estreia-neste-sabado/",
-    "updatedAt": "2026-12-06T17:49:01-03:00",
+    "logisticsNote": "Atualização oficial de 04/12/2026: O Natal da Natureza tem estreia remarcada para 05/12/2026, às 20h, com temporada anunciada até 30/12, exceto terças-feiras. Entrada pela Rua Fredolin Wolf, junto ao lago do Parque Tingui, Curitiba/PR. O cadastro do primeiro fim de semana passa a representar 5 e 6/12; o anúncio anterior de 4/12 foi superado pelo adiamento. A gratuidade consta do anúncio oficial anterior. Duração, retirada de ingressos, política para chuva, classificação etária e estrutura para bebês e carrinhos continuam sem esclarecimento nesta atualização. Há teatro, música, projeções e jatos de água iluminados: considerar os estímulos e a proximidade do lago com crianças pequenas. Não há previsão de lotação. Fonte da remarcação: https://www.fundacaoculturaldecuritiba.com.br/noticias/espetaculo-natalino-em-palco-flutuante-e-aguas-luminosas-estreia-neste-sabado/ Atualização de 15/12/2026, conferida em 16/12: o cartaz oficial da FCC informa apresentações diárias às 20h até 30/12, exceto 15, 24 e 25/12, e confirma gratuidade. Essa lista difere da orientação anterior de folga em todas as terças-feiras. As novas fichas cobrem somente 19 e 20/12, datas permitidas pelas duas versões; para outras datas, conferir a programação atual antes de sair. Fonte: https://www.instagram.com/fcccuritiba/p/Dg-rZCKJRPH/",
+    "updatedAt": "2026-12-16T17:50:55-03:00",
     "activities": [
       {
         "id": "parque-tingui--natal-da-natureza-primeiro-fim-de-semana-2026-12-04",
@@ -2517,6 +2539,28 @@
         "endsAt": "2026-12-13",
         "checkedAt": "2026-12-06",
         "updatedAt": "2026-12-06T17:49:01-03:00"
+      },
+      {
+        "id": "parque-tingui--natal-da-natureza-2026-12-19",
+        "title": "O Natal da Natureza — 19 de dezembro de 2026",
+        "description": "Sessão gratuita de O Natal da Natureza no Parque Tingui, Curitiba/PR, em 19/12/2026, às 20h. O cartaz oficial da FCC publicado em 15/12 confirma o show de águas e a programação diária até 30/12, exceto 15, 24 e 25/12; esta ficha cobre somente a sessão indicada. Não confundir com as sessões anteriores já cadastradas. O anúncio não informa duração, retirada de ingressos, classificação etária, estrutura para bebês, fraldário ou circulação com carrinho. Considere o horário noturno, os estímulos luminosos e sonoros e a proximidade do lago com crianças pequenas. Programação sujeita a alterações; condições em caso de chuva não esclarecidas. Não há previsão de lotação nem garantia de ambiente tranquilo.",
+        "url": "https://www.instagram.com/fcccuritiba/p/Dg-rZCKJRPH/",
+        "kind": "event",
+        "startsAt": "2026-12-19",
+        "endsAt": "2026-12-19",
+        "checkedAt": "2026-12-16",
+        "updatedAt": "2026-12-16T17:50:55-03:00"
+      },
+      {
+        "id": "parque-tingui--natal-da-natureza-2026-12-20",
+        "title": "O Natal da Natureza — 20 de dezembro de 2026",
+        "description": "Sessão gratuita de O Natal da Natureza no Parque Tingui, Curitiba/PR, em 20/12/2026, às 20h. O cartaz oficial da FCC publicado em 15/12 confirma o show de águas e a programação diária até 30/12, exceto 15, 24 e 25/12; esta ficha cobre somente a sessão indicada. Não confundir com as sessões anteriores já cadastradas. O anúncio não informa duração, retirada de ingressos, classificação etária, estrutura para bebês, fraldário ou circulação com carrinho. Considere o horário noturno, os estímulos luminosos e sonoros e a proximidade do lago com crianças pequenas. Programação sujeita a alterações; condições em caso de chuva não esclarecidas. Não há previsão de lotação nem garantia de ambiente tranquilo.",
+        "url": "https://www.instagram.com/fcccuritiba/p/Dg-rZCKJRPH/",
+        "kind": "event",
+        "startsAt": "2026-12-20",
+        "endsAt": "2026-12-20",
+        "checkedAt": "2026-12-16",
+        "updatedAt": "2026-12-16T17:50:55-03:00"
       }
     ]
   },
