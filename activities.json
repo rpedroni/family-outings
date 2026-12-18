@@ -1807,10 +1807,10 @@
     "area": "curitiba",
     "setting": "indoor",
     "cost": "paid",
-    "description": "Auditório do Centro Cultural Teatro Guaíra, em Curitiba/PR, com espetáculos musicais infantis. Este cadastro reúne apresentações públicas anunciadas, não visitação livre ao edifício.",
+    "description": "Auditório do Centro Cultural Teatro Guaíra, em Curitiba/PR, com espetáculos de música, teatro e dança. Este cadastro reúne apresentações públicas anunciadas, não visitação livre ao edifício; confira o público e as condições de cada sessão.",
     "url": "https://www.teatroguaira.pr.gov.br/Evento/Fantastica-Fabrica-de-Cancoes-Concert",
     "checkedAt": "2026-10-16",
-    "updatedAt": "2026-10-16T17:50:09-03:00",
+    "updatedAt": "2026-12-18T17:49:54-03:00",
     "crowdNote": "Não há previsão de lotação verificada. Ingressos pagos e lotes limitados não garantem tranquilidade nem disponibilidade.",
     "logisticsNote": "Entrada pela Rua XV de Novembro, 971, Centro. Confira datas, horários, preços e regras de cada espetáculo. Classificação livre não significa atividade concebida para bebês; regras para colo e carrinhos e existência de fraldário não foram confirmadas.",
     "activities": [
@@ -1835,6 +1835,28 @@
         "kind": "event",
         "startsAt": "2026-10-31",
         "endsAt": "2026-11-01"
+      },
+      {
+        "id": "guairinha--latinidades-2026-12-19",
+        "title": "Latinidades — Balé Teatro Guaíra, 19 de dezembro de 2026",
+        "description": "Balé Teatro Guaíra apresenta “Incubadora de Criação: Latinidades” no Guairinha, em Curitiba/PR, em 19/12/2026, às 20h30, com abertura do auditório às 19h30. O programa reúne três obras de dança contemporânea sobre rituais populares, memórias de migração e ritmos do campo argentino. Classificação livre; não é anunciado como espetáculo infantil, e a classificação não confirma adequação sensorial para bebês. Ingressos: R$ 20 inteira e R$ 10 meia, conforme elegibilidade; a bilheteria online consultada apresenta taxa de R$ 0 e lugares não marcados. Venda pelo DiskIngressos e na bilheteria do Teatro Guaíra; disponibilidade de lugares não verificada. Duração, regras para crianças de colo, carrinhos e fraldário não informadas. Não há previsão de lotação. Entrada: Rua XV de Novembro, 971, Centro. Bilheteria da sessão: https://www.diskingressos.com.br/evento/4411/19-12-2026/pr/curitiba/bale-teatro-guaira-apresenta-incubadora-de-criacao-latinidades .",
+        "updatedAt": "2026-12-18T17:49:54-03:00",
+        "checkedAt": "2026-12-18",
+        "url": "https://www.teatroguaira.pr.gov.br/Noticia/Bale-Teatro-Guaira-apresenta-Latinidades-primeira-edicao-da-Incubadora-de-Criacao",
+        "kind": "event",
+        "startsAt": "2026-12-19",
+        "endsAt": "2026-12-19"
+      },
+      {
+        "id": "guairinha--latinidades-2026-12-20",
+        "title": "Latinidades — Balé Teatro Guaíra, 20 de dezembro de 2026",
+        "description": "Balé Teatro Guaíra apresenta “Incubadora de Criação: Latinidades” no Guairinha, em Curitiba/PR, em 20/12/2026, às 18h, com abertura do auditório às 17h. O programa reúne três obras de dança contemporânea sobre rituais populares, memórias de migração e ritmos do campo argentino. Classificação livre; não é anunciado como espetáculo infantil, e a classificação não confirma adequação sensorial para bebês. Ingressos: R$ 20 inteira e R$ 10 meia, conforme elegibilidade; a bilheteria online consultada apresenta taxa de R$ 0 e lugares não marcados. Venda pelo DiskIngressos e na bilheteria do Teatro Guaíra; disponibilidade de lugares não verificada. Duração, regras para crianças de colo, carrinhos e fraldário não informadas. Não há previsão de lotação. Entrada: Rua XV de Novembro, 971, Centro. Esta sessão terá audiodescrição e Libras, conforme anúncio oficial. Bilheteria da sessão: https://www.diskingressos.com.br/evento/4412/20-12-2026/pr/curitiba/bale-teatro-guaira-apresenta-incubadora-de-criacao-latinidades .",
+        "updatedAt": "2026-12-18T17:49:54-03:00",
+        "checkedAt": "2026-12-18",
+        "url": "https://www.teatroguaira.pr.gov.br/Noticia/Bale-Teatro-Guaira-apresenta-Latinidades-primeira-edicao-da-Incubadora-de-Criacao",
+        "kind": "event",
+        "startsAt": "2026-12-20",
+        "endsAt": "2026-12-20"
       }
     ]
   },
