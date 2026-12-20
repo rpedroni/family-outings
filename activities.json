@@ -746,20 +746,20 @@
     "area": "curitiba",
     "setting": "mixed",
     "cost": "unknown",
-    "description": "Uma alternativa de história natural no Capão da Imbuia, diferente de repetir o zoológico. Pode entrar no roteiro como visita de museu; atividades educativas específicas não foram confirmadas nesta checagem.",
-    "url": "https://turismo.curitiba.pr.gov.br/conteudos/museus/140/",
-    "checkedAt": "2026-09-29",
-    "crowdNote": "Sem dados verificados de lotação. A ficha municipal informa abertura também aos domingos e feriados.",
-    "logisticsNote": "Rua Benedito Conceição, 407. Terça a sexta, 9h–17h; sábados, domingos e feriados, 10h–16h. Valor, necessidade de reserva e estrutura para carrinho não informados na ficha consultada.",
-    "updatedAt": "2026-09-29T10:38:40-03:00",
+    "description": "Museu de história natural em Curitiba/PR com a exposição interna Ecossistemas Brasileiros, dioramas e animais taxidermizados, além do percurso No Caminho das Araucárias em passarela elevada no bosque e da Calçada da Fauna, com pegadas de animais nativos.",
+    "url": "https://turismo.curitiba.pr.gov.br/conteudo/guia-de-museus-e-memoriais/2723",
+    "checkedAt": "2026-12-20",
+    "crowdNote": "Não há previsão de lotação verificada. A abertura aos domingos consta do guia municipal; não significa menor movimento nem confirma abertura em feriados.",
+    "logisticsNote": "Horário do guia municipal atual, conferido em 20/12/2026: terça a domingo, das 9h às 16h45. Substitui os horários diferentes de dias úteis e fins de semana registrados anteriormente. O guia atual indica Rua Prof. Nivaldo Braga, 1369, Capão da Imbuia; o cadastro anterior indicava Rua Benedito Conceição, 407. Confirme o acesso de visitantes antes de sair, sem presumir que os dois endereços sejam entradas intercambiáveis. Valor, reserva, fraldário e condições de circulação com carrinho não esclarecidos. Horários de feriados precisam de confirmação específica. Fonte: https://turismo.curitiba.pr.gov.br/conteudo/guia-de-museus-e-memoriais/2723",
+    "updatedAt": "2026-12-20T17:52:27-03:00",
     "activities": [
       {
         "id": "museu-historia-natural-capao-imbuia--visit",
         "title": "Visita ao local",
-        "description": "Uma alternativa de história natural no Capão da Imbuia, diferente de repetir o zoológico. Pode entrar no roteiro como visita de museu; atividades educativas específicas não foram confirmadas nesta checagem.",
-        "updatedAt": "2026-09-29T10:38:40-03:00",
-        "checkedAt": "2026-09-29",
-        "url": "https://turismo.curitiba.pr.gov.br/conteudos/museus/140/",
+        "description": "Museu de história natural em Curitiba/PR com a exposição interna Ecossistemas Brasileiros, dioramas e animais taxidermizados, além do percurso No Caminho das Araucárias em passarela elevada no bosque e da Calçada da Fauna, com pegadas de animais nativos. Horário do guia municipal atual, conferido em 20/12/2026: terça a domingo, das 9h às 16h45. Substitui os horários diferentes de dias úteis e fins de semana registrados anteriormente. O guia atual indica Rua Prof. Nivaldo Braga, 1369, Capão da Imbuia; o cadastro anterior indicava Rua Benedito Conceição, 407. Confirme o acesso de visitantes antes de sair, sem presumir que os dois endereços sejam entradas intercambiáveis. Valor, reserva, fraldário e condições de circulação com carrinho não esclarecidos. Horários de feriados precisam de confirmação específica. Fonte: https://turismo.curitiba.pr.gov.br/conteudo/guia-de-museus-e-memoriais/2723",
+        "updatedAt": "2026-12-20T17:52:27-03:00",
+        "checkedAt": "2026-12-20",
+        "url": "https://turismo.curitiba.pr.gov.br/conteudo/guia-de-museus-e-memoriais/2723",
         "kind": "visit",
         "startsAt": null,
         "endsAt": null
@@ -2778,6 +2778,62 @@
         "endsAt": "2026-12-13",
         "checkedAt": "2026-12-07",
         "updatedAt": "2026-12-07T17:48:36-03:00"
+      }
+    ]
+  },
+  {
+    "id": "muma-museu-municipal-arte",
+    "name": "MuMA — Museu Municipal de Arte",
+    "category": "museum",
+    "city": "Curitiba/PR",
+    "area": "curitiba",
+    "setting": "indoor",
+    "cost": "free",
+    "description": "Museu de arte no Portão Cultural, com exposições para observar obras e conversar sobre cores, formas e temas. A mostra Fluxos Impressos aborda a água por meio da gravura; não é uma atividade prática infantil.",
+    "url": "https://www.instagram.com/fcccuritiba/reel/DhJWgQZPn9N/",
+    "checkedAt": "2026-12-20",
+    "updatedAt": "2026-12-20T17:52:27-03:00",
+    "crowdNote": "Não há previsão de lotação verificada. Entrada gratuita não garante ambiente tranquilo.",
+    "logisticsNote": "Sala Domício Pedroso, Portão Cultural, Av. República Argentina, 3430. Terça a domingo, 10h–19h; fechado em 24, 25 e 31/12/2026 e 01/01/2027. A FCC informa entrada gratuita e acesso por chegada. Estrutura para bebês e carrinhos não esclarecida. A data de encerramento da exposição não confirma abertura em uma segunda-feira.",
+    "activities": [
+      {
+        "id": "muma-museu-municipal-arte--fluxos-impressos-2026-2027",
+        "title": "Fluxos Impressos — exposição 2026–2027",
+        "description": "Exposição de gravuras “Fluxos Impressos: entre margens, afluentes e memórias da água”, na Sala Domício Pedroso do MuMA, no Portão Cultural, em Curitiba/PR. Reúne obras do Grupo de Pesquisa em Gravura Contemporânea (GRACON/CNPq), coordenado por Renato Torres, sobre sentidos e memórias da água. A FCC confirmou em 19/12/2026 que a mostra já está em cartaz e segue até 15/02/2027; a data inicial não foi informada. Entrada gratuita, sem inscrição, conforme o anúncio. Visitação de terça a domingo, das 10h às 19h; fechado em 24, 25 e 31/12/2026 e 01/01/2027. O encerramento anunciado não implica abertura excepcional na segunda-feira, 15/02. É uma visita expositiva, não uma oficina infantil nem autorização para tocar nas obras. Idade mínima, avisos sensoriais específicos, fraldário e percurso com carrinho não informados. Não há previsão de lotação; gratuidade não garante tranquilidade. Endereço: Av. República Argentina, 3430.",
+        "url": "https://www.instagram.com/fcccuritiba/reel/DhJWgQZPn9N/",
+        "kind": "event",
+        "startsAt": null,
+        "endsAt": "2027-02-15",
+        "checkedAt": "2026-12-20",
+        "updatedAt": "2026-12-20T17:52:27-03:00"
+      }
+    ]
+  },
+  {
+    "id": "parque-nautico-curitiba",
+    "name": "Parque Náutico",
+    "category": "park",
+    "city": "Curitiba/PR",
+    "area": "curitiba",
+    "setting": "outdoor",
+    "cost": "free",
+    "description": "Parque de Curitiba com circuito natalino que reúne decoração junto ao lago, passarela iluminada, trenzinho e Casa do Papai Noel. O anúncio municipal também destaca um novo parquinho.",
+    "url": "https://www.instagram.com/curitiba_pmc/reel/DhLmp1bQ1Tv/",
+    "checkedAt": "2026-12-20",
+    "updatedAt": "2026-12-20T17:52:27-03:00",
+    "crowdNote": "Não há previsão de lotação verificada. Circuitos natalinos podem concentrar visitantes; entrada gratuita não garante pouco movimento.",
+    "logisticsNote": "Circuito natalino confirmado até 23/12/2026. A Prefeitura remete os horários das atrações ao Guia Curitiba; o portal estava inacessível nesta consulta. Não presumir horários ou permissão de bebês no trenzinho. Fraldário e acesso com carrinho não confirmados. Acompanhe alterações nos canais oficiais antes de sair.",
+    "activities": [
+      {
+        "id": "parque-nautico-curitiba--circuito-natal-2026",
+        "title": "Circuito de Natal no Parque Náutico — 2026",
+        "description": "Circuito de Natal no Parque Náutico, em Curitiba/PR, confirmado pela Prefeitura em publicação de 20/12/2026, com término em 23/12/2026 e entrada gratuita. O anúncio apresenta passarela iluminada, decoração da Torre de Cronometragem, estrela sobre o lago, Trenzinho de Natal, Casa do Papai Noel e novo parquinho. A data inicial não foi informada nesse post. Os horários de cada atração são remetidos ao Guia Curitiba, que não pôde ser acessado nesta consulta; não presumir funcionamento simultâneo ou durante todo o horário do parque. Regras oficiais de idade/altura, participação de bebês no trenzinho, fraldário e circulação com carrinho não foram confirmadas. Considere a proximidade do lago e os estímulos luminosos com crianças pequenas. Não há previsão de lotação e a gratuidade não garante tranquilidade. Esta ficha registra somente o circuito natalino, não uma programação permanente.",
+        "url": "https://www.instagram.com/curitiba_pmc/reel/DhLmp1bQ1Tv/",
+        "kind": "event",
+        "startsAt": null,
+        "endsAt": "2026-12-23",
+        "checkedAt": "2026-12-20",
+        "updatedAt": "2026-12-20T17:52:27-03:00"
       }
     ]
   }
