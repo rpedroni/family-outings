@@ -2875,5 +2875,61 @@
         "endsAt": null
       }
     ]
+  },
+  {
+    "id": "parque-lago-azul",
+    "name": "Parque Natural Municipal Lago Azul",
+    "category": "park",
+    "city": "Curitiba",
+    "area": "curitiba",
+    "setting": "outdoor",
+    "cost": "unknown",
+    "description": "Parque em Curitiba/PR com parquinho infantil, espaços para piquenique, passarelas no bosque, lago e mirante. Uma opção para combinar brincadeiras e uma caminhada curta, sem precisar percorrer toda a área.",
+    "url": "https://locais.curitiba.pr.gov.br/parque-natural-municipal-lago-azul/1546",
+    "checkedAt": "2026-12-27",
+    "crowdNote": "Não há contagem de visitantes nem previsão de lotação verificada. Trilhas arborizadas e descrições de sossego não garantem pouco movimento, sobretudo em fins de semana e feriados.",
+    "logisticsNote": "O diretório oficial informa abertura diária das 6h às 20h e endereço na Rua Colomba Merlin, 831. Há divergência de bairro na própria página: o texto menciona Umbará e o endereço identifica Ganchinho; use o endereço para localizar a entrada. O portal municipal de turismo também confirma área de lazer infantil, trilhas e mirante. O horário é regular: exceções no Ano-Novo não foram confirmadas. Valor ou gratuidade de entrada não explicitados nas páginas acessíveis. A existência de passarelas não comprova percurso integral acessível a carrinhos. Fraldário, banheiros, estacionamento, condições do piso e limites de idade dos brinquedos não foram esclarecidos. Supervisão constante perto do lago, do deck e do mirante; não há autorização de banho confirmada. A página descreve lanchonete/bistrô, mas não confirma seu funcionamento na data escolhida. Fontes consultadas em 27/12/2026: diretório oficial e https://turismo.curitiba.pr.gov.br/conteudo/parques-e-natureza/2722 .",
+    "updatedAt": "2026-12-27T17:49:53-03:00",
+    "activities": [
+      {
+        "id": "parque-lago-azul--visit",
+        "title": "Visita ao local",
+        "description": "Parque em Curitiba/PR com parquinho infantil, espaços para piquenique, passarelas no bosque, lago e mirante. Uma opção para combinar brincadeiras e uma caminhada curta, sem precisar percorrer toda a área. O diretório oficial informa abertura diária das 6h às 20h e endereço na Rua Colomba Merlin, 831. Há divergência de bairro na própria página: o texto menciona Umbará e o endereço identifica Ganchinho; use o endereço para localizar a entrada. O portal municipal de turismo também confirma área de lazer infantil, trilhas e mirante. O horário é regular: exceções no Ano-Novo não foram confirmadas. Valor ou gratuidade de entrada não explicitados nas páginas acessíveis. A existência de passarelas não comprova percurso integral acessível a carrinhos. Fraldário, banheiros, estacionamento, condições do piso e limites de idade dos brinquedos não foram esclarecidos. Supervisão constante perto do lago, do deck e do mirante; não há autorização de banho confirmada. A página descreve lanchonete/bistrô, mas não confirma seu funcionamento na data escolhida. Fontes consultadas em 27/12/2026: diretório oficial e https://turismo.curitiba.pr.gov.br/conteudo/parques-e-natureza/2722 . Não há contagem de visitantes nem previsão de lotação verificada. Trilhas arborizadas e descrições de sossego não garantem pouco movimento, sobretudo em fins de semana e feriados.",
+        "updatedAt": "2026-12-27T17:49:53-03:00",
+        "checkedAt": "2026-12-27",
+        "url": "https://locais.curitiba.pr.gov.br/parque-natural-municipal-lago-azul/1546",
+        "kind": "visit",
+        "startsAt": null,
+        "endsAt": null
+      }
+    ]
+  },
+  {
+    "id": "parque-barreirinha",
+    "name": "Parque Municipal Barreirinha",
+    "category": "park",
+    "city": "Curitiba",
+    "area": "curitiba",
+    "setting": "outdoor",
+    "cost": "unknown",
+    "description": "Parque em Curitiba/PR com trilhas entre araucárias, imbuias e canelas, lagos e playground. A proposta é observar a natureza e alternar caminhada com brincadeiras; não há oficina ou visita guiada específica confirmada.",
+    "url": "https://locais.curitiba.pr.gov.br/parque-municipal-barreirinha/1541",
+    "checkedAt": "2026-12-27",
+    "crowdNote": "Não há contagem de visitantes nem previsão de lotação verificada. Trilhas arborizadas e descrições de sossego não garantem pouco movimento, sobretudo em fins de semana e feriados.",
+    "logisticsNote": "O diretório oficial informa abertura diária das 6h às 18h, na Avenida Anita Garibaldi, 6100, Barreirinha. Também relaciona playground, churrasqueiras, quadras e lanchonete; funcionamento desses serviços e eventual reserva de churrasqueira não foram confirmados. Horário regular, sem confirmação de exceções para o Ano-Novo. Valor ou gratuidade de entrada não explicitados nas páginas acessíveis. O horto anexo tem funções de produção de mudas e pesquisa: sua existência não comprova visitação familiar livre ou atividade prática disponível. Idade/altura dos brinquedos, fraldário, banheiros, estacionamento e percurso adequado a carrinhos não foram esclarecidos. Manter crianças acompanhadas junto aos lagos e nascentes. Fontes consultadas em 27/12/2026: diretório oficial e https://turismo.curitiba.pr.gov.br/conteudo/parques-e-natureza/2722 .",
+    "updatedAt": "2026-12-27T17:49:53-03:00",
+    "activities": [
+      {
+        "id": "parque-barreirinha--visit",
+        "title": "Visita ao local",
+        "description": "Parque em Curitiba/PR com trilhas entre araucárias, imbuias e canelas, lagos e playground. A proposta é observar a natureza e alternar caminhada com brincadeiras; não há oficina ou visita guiada específica confirmada. O diretório oficial informa abertura diária das 6h às 18h, na Avenida Anita Garibaldi, 6100, Barreirinha. Também relaciona playground, churrasqueiras, quadras e lanchonete; funcionamento desses serviços e eventual reserva de churrasqueira não foram confirmados. Horário regular, sem confirmação de exceções para o Ano-Novo. Valor ou gratuidade de entrada não explicitados nas páginas acessíveis. O horto anexo tem funções de produção de mudas e pesquisa: sua existência não comprova visitação familiar livre ou atividade prática disponível. Idade/altura dos brinquedos, fraldário, banheiros, estacionamento e percurso adequado a carrinhos não foram esclarecidos. Manter crianças acompanhadas junto aos lagos e nascentes. Fontes consultadas em 27/12/2026: diretório oficial e https://turismo.curitiba.pr.gov.br/conteudo/parques-e-natureza/2722 . Não há contagem de visitantes nem previsão de lotação verificada. Trilhas arborizadas e descrições de sossego não garantem pouco movimento, sobretudo em fins de semana e feriados.",
+        "updatedAt": "2026-12-27T17:49:53-03:00",
+        "checkedAt": "2026-12-27",
+        "url": "https://locais.curitiba.pr.gov.br/parque-municipal-barreirinha/1541",
+        "kind": "visit",
+        "startsAt": null,
+        "endsAt": null
+      }
+    ]
   }
 ]
