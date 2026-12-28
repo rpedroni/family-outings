@@ -2931,5 +2931,61 @@
         "endsAt": null
       }
     ]
+  },
+  {
+    "id": "teatro-guaira-guairao",
+    "name": "Teatro Guaíra — Guairão",
+    "description": "Sala de espetáculos em Curitiba/PR, distinta do Guairinha. A programação da 44ª Oficina de Música inclui apresentação infantil do Palavra Cantada; acesso vinculado ao evento e ao ingresso, não visitação livre.",
+    "url": "https://www.diskingressos.com.br/evento/4570/2027-01-17/pr/curitiba/palavra-cantada-participacao-especial-programa-musicar",
+    "logisticsNote": "Endereço informado pela bilheteria: Rua Conselheiro Laurindo, 175, Curitiba/PR. Para Palavra Cantada em 17/01/2027, abertura às 16h30 e apresentação às 17h30. Auditório com lugares não marcados. Inteira anunciada a R$ 60 mais R$ 7,80 de taxa; modalidades de meia-entrada a R$ 30 mais R$ 3,90, mediante elegibilidade. Não foram confirmadas regras de ingresso para bebês, fraldário, guarda de carrinhos ou duração. Consulte as condições da sessão antes de comprar.",
+    "category": "show",
+    "city": "Curitiba/PR",
+    "area": "curitiba",
+    "setting": "indoor",
+    "cost": "paid",
+    "checkedAt": "2026-12-28",
+    "updatedAt": "2026-12-28T17:51:05-03:00",
+    "crowdNote": "Não há previsão de lotação verificada. Ingresso pago não garante tranquilidade; disponibilidade de lugares não confirmada.",
+    "activities": [
+      {
+        "id": "teatro-guaira-guairao--palavra-cantada-musicar-2027-01-17",
+        "title": "Palavra Cantada com o programa MusicaR — 17 de janeiro de 2027",
+        "description": "Show infantil de Sandra Peres e Paulo Tatit no Guairão, em Curitiba/PR, em 17/01/2027, às 17h30, com abertura às 16h30 e participação especial das crianças do programa MusicaR. Integra a 44ª Oficina de Música de Curitiba. Auditório com lugares não marcados. A bilheteria anuncia inteira de R$ 60 mais R$ 7,80 de taxa e modalidades de meia-entrada de R$ 30 mais R$ 3,90, conforme elegibilidade; valores não comprovam assentos disponíveis. A página apresenta o símbolo L, mas as condições etárias detalhadas não ficaram acessíveis nesta consulta. Duração, cobrança para bebês, fraldário e circulação com carrinho não confirmados. Considere os estímulos sonoros de um show para crianças pequenas e bebês; não há previsão de lotação nem garantia de tranquilidade. Endereço divulgado: Rua Conselheiro Laurindo, 175. Data, local e participação do MusicaR também confirmados pela FCC em notícia de 16/12/2026: https://www.fundacaoculturaldecuritiba.com.br/noticias/veja-os-principais-shows-da-44-oficina-de-musica-de-curitiba-ingressos-estao-a-venda/",
+        "url": "https://www.diskingressos.com.br/evento/4570/2027-01-17/pr/curitiba/palavra-cantada-participacao-especial-programa-musicar",
+        "startsAt": "2027-01-17",
+        "endsAt": "2027-01-17",
+        "kind": "event",
+        "updatedAt": "2026-12-28T17:51:05-03:00",
+        "checkedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "teatro-da-reitoria-ufpr",
+    "name": "Teatro da Reitoria — UFPR",
+    "description": "Teatro em Curitiba/PR com programação de espetáculos. A 44ª Oficina de Música inclui Beatles para Crianças; acesso conforme a sessão e o ingresso, sem visitação livre confirmada.",
+    "url": "https://comprenozet.com.br/eventos/44-oficina-de-musica-de-curitiba-beatles-para-criancas-meu-primeiro-show-de-rock/",
+    "logisticsNote": "Rua XV de Novembro, 1299, Centro, Curitiba/PR. Beatles para Crianças está anunciado para 24/01/2027, às 16h, em sessão única. Bilheteria indica R$ 40 inteira e R$ 20 meia-entrada, conforme elegibilidade e comprovação; eventuais taxas adicionais não foram confirmadas. Classificação livre não esclarece cobrança para bebês, fraldário ou condições para carrinhos. Duração e assentos disponíveis não verificados.",
+    "category": "show",
+    "city": "Curitiba/PR",
+    "area": "curitiba",
+    "setting": "indoor",
+    "cost": "paid",
+    "checkedAt": "2026-12-28",
+    "updatedAt": "2026-12-28T17:51:05-03:00",
+    "crowdNote": "Não há previsão de lotação verificada. Ingresso pago não garante tranquilidade; disponibilidade de lugares não confirmada.",
+    "activities": [
+      {
+        "id": "teatro-da-reitoria-ufpr--beatles-para-criancas-2027-01-24",
+        "title": "Beatles para Crianças: Meu primeiro show de rock — 24 de janeiro de 2027",
+        "description": "Show para crianças e famílias no Teatro da Reitoria, em Curitiba/PR, em 24/01/2027, às 16h, em sessão única da 44ª Oficina de Música. A apresentação reúne canções dos Beatles e histórias contadas e cantadas. A página oficial de venda informa classificação livre, inteira de R$ 40 e meia-entrada de R$ 20, sujeita aos critérios legais e à comprovação no acesso; eventuais taxas adicionais não foram confirmadas. A presença de opções de compra não comprova lugares restantes. Duração, gratuidade ou ingresso de bebês, fraldário e condições para carrinhos não esclarecidos. Classificação livre não é garantia de conforto sensorial para bebês; considere o som de uma apresentação de rock. Não há previsão de lotação. Endereço: Rua XV de Novembro, 1299, Centro. Data e local também confirmados pela FCC em notícia de 16/12/2026: https://www.fundacaoculturaldecuritiba.com.br/noticias/veja-os-principais-shows-da-44-oficina-de-musica-de-curitiba-ingressos-estao-a-venda/",
+        "url": "https://comprenozet.com.br/eventos/44-oficina-de-musica-de-curitiba-beatles-para-criancas-meu-primeiro-show-de-rock/",
+        "startsAt": "2027-01-24",
+        "endsAt": "2027-01-24",
+        "kind": "event",
+        "updatedAt": "2026-12-28T17:51:05-03:00",
+        "checkedAt": "2026-12-28"
+      }
+    ]
   }
 ]
