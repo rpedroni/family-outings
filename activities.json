@@ -1910,7 +1910,7 @@
     "description": "Espaço cultural no Centro de Curitiba/PR com cinema, narração de histórias e visitas mediadas ao patrimônio. As atividades regulares cadastradas são gratuitas e têm regras próprias de agendamento; a visita patrimonial depende de confirmação. A programação também inclui espetáculo natalino ao ar livre, na fachada, com entrada gratuita confirmada pelo Sesc; regras de retirada de ingresso e disponibilidade não foram esclarecidas.",
     "url": "https://www.sescpr.com.br/unidade/sesc-paco-da-liberdade/",
     "checkedAt": "2026-10-20",
-    "updatedAt": "2026-12-21T17:51:03-03:00",
+    "updatedAt": "2026-12-29T17:51:45-03:00",
     "crowdNote": "Não há previsão de movimento verificada. A Hora do Conto anuncia 10 vagas, sem confirmação de disponibilidade; não extrapolar essa capacidade para o cinema ou para toda a unidade.",
     "logisticsNote": "Praça Generoso Marques, 189, Curitiba/PR. A unidade informa terça a sexta das 10h às 21h, sábados das 10h às 17h45 e domingos e feriados das 11h às 17h. Esses são horários da unidade, não sessões contínuas das atividades. Hora do Conto na biblioteca, mediante agendamento; cinema no CinePensamento. Fraldário, circulação com carrinho e regras para bebês não verificados. A visita patrimonial exige confirmação prévia e tem mínimo de três e máximo de 25 participantes por horário. A página apresenta divergência entre os horários do serviço e do formulário; confira os detalhes na atividade e aguarde a confirmação antes de organizar o deslocamento. Atenção ao feriado de 20/11/2026: a unidade estará fechada, conforme comunicado oficial do Sesc PR publicado em 19/11/2026. O fechamento excepcional prevalece sobre os horários regulares e impede as atividades presenciais nessa data; não é um novo evento. Fonte: https://www.sescpr.com.br/2026/11/aviso-de-funcionamento-das-unidades-no-feriado-de-20-de-novembro/. Funcionamento excepcional de fim de ano, conferido em 21/12/2026: o aviso específico do Sesc Paço da Liberdade anuncia abertura em 22 e 29/12/2026 e 05/01/2027, das 10h às 21h, com fechamento nos demais dias desse período e retomada do atendimento normal em 06/01/2027. Não contar com visita no fim de semana de 26 e 27/12. Embora o comunicado geral de 16/12 liste o Paço entre as unidades que não participam do recesso, a página da própria unidade restringe o atendimento a essas datas; prevalece esta orientação específica para planejar a ida. A abertura do edifício não confirma sessões de Hora do Conto ou visitas mediadas: mantenha a exigência de agendamento e confirmação. Fonte: https://www.sescpr.com.br/unidade/sesc-paco-da-liberdade/ .",
     "activities": [
@@ -2148,13 +2148,13 @@
       {
         "id": "sesc-paco-da-liberdade--fotografar-invisivel-2027-01-07",
         "title": "Fotografar o invisível: luz, sombra e percepção — 7 de janeiro de 2027",
-        "description": "Oficina gratuita no Centro de Informação Digital do Sesc Paço da Liberdade, em Curitiba/PR, em 07/01/2027, das 13h às 16h. Propõe experimentar fotografia com luz, sombra, reflexos, aproximação e perspectiva, explorando a criação de imagens e a observação do cotidiano. É necessário fazer inscrição na Central de Relacionamento do Sesc Paço da Liberdade; vagas disponíveis não foram verificadas. A fonte não esclarece idade mínima, participação de crianças pequenas ou regras para bebês acompanhantes: confirme esses pontos antes da inscrição, sem tratar a oficina como especificamente infantil. Considere a duração de três horas. Fraldário, circulação com carrinho e materiais a levar não esclarecidos. Endereço: Praça Generoso Marques, 189. Não há previsão de lotação; gratuidade não garante tranquilidade.",
-        "updatedAt": "2026-12-10T17:51:48-03:00",
-        "checkedAt": "2026-12-10",
-        "url": "https://www.sescpr.com.br/atividade/oficina-fotografar-o-invisivel-luz-sombra-e-percepcao-07-01-2027-1300/",
+        "description": "Atualização conferida em 29/12/2026: a página oficial anteriormente ligada a 07/01/2027 agora redireciona para a sessão de 27/02/2027, das 13h às 16h, também indicada no índice de programação. Não contar com a data de 7 de janeiro que permanece no título histórico deste registro. Oficina gratuita no Centro de Informação Digital do Sesc Paço da Liberdade, em Curitiba/PR, para experimentar fotografia com luz, sombra, reflexos, aproximação e perspectiva. É necessário fazer inscrição na Central de Relacionamento da unidade; vagas disponíveis não foram verificadas. A fonte não esclarece idade mínima, participação de crianças pequenas ou regras para bebês acompanhantes: confirme esses pontos antes da inscrição, sem tratar a oficina como especificamente infantil. Considere a duração de três horas. Fraldário, circulação com carrinho e materiais a levar não esclarecidos. Endereço: Praça Generoso Marques, 189. Não há previsão de lotação; gratuidade não garante tranquilidade. A atualização preserva a identidade e o histórico da atividade, sem criar uma sessão duplicada.",
+        "updatedAt": "2026-12-29T17:51:45-03:00",
+        "checkedAt": "2026-12-29",
+        "url": "https://www.sescpr.com.br/atividade/oficina-fotografar-o-invisivel-luz-sombra-e-percepcao-27-02-2027-1300/",
         "kind": "event",
-        "startsAt": "2027-01-07",
-        "endsAt": "2027-01-07"
+        "startsAt": "2027-02-27",
+        "endsAt": "2027-02-27"
       },
       {
         "id": "sesc-paco-da-liberdade--desenhando-luz-2027-01-28",
@@ -2985,6 +2985,34 @@
         "kind": "event",
         "updatedAt": "2026-12-28T17:51:05-03:00",
         "checkedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "parque-municipal-passauna",
+    "name": "Parque Municipal Passaúna",
+    "category": "park",
+    "city": "Curitiba/PR",
+    "area": "curitiba",
+    "setting": "outdoor",
+    "cost": "unknown",
+    "description": "Parque à beira da represa do Passaúna, no bairro Augusta, em Curitiba/PR, para contemplar a paisagem e escolher um trecho de caminhada. O portal municipal de turismo descreve mirante e trilha ecológica de 3,5 km junto ao lago, com pontes de madeira; não é necessário tratar o percurso completo como meta para uma visita com crianças.",
+    "url": "https://locais.curitiba.pr.gov.br/parque-municipal-passauna/1549",
+    "checkedAt": "2026-12-29",
+    "crowdNote": "Não há previsão de movimento verificada. A apresentação promocional do guia municipal como alternativa à aglomeração não comprova tranquilidade para uma data específica.",
+    "logisticsNote": "O diretório oficial informa abertura diária das 6h às 19h, na Rua Ângelo Marqueto, 2528, Augusta, e acesso secundário pela Rua Eduardo Sprada, 8697. Horários excepcionais de feriados não foram confirmados. O guia turístico municipal descreve mirante de 12 metros de altura e trilha junto à represa; mantenha supervisão próxima das crianças junto à água, nas pontes e no mirante. Pavimentação integral, circulação com carrinho, banheiros e fraldário não foram confirmados nas fontes acessíveis. Não foram publicadas nessas páginas condições de cobrança ou reserva para a visita; custo permanece não confirmado. O guia menciona caiaque, canoa havaiana e stand up paddle, mas não estabelece operador, preços, disponibilidade nem idade/altura mínima: essas modalidades não integram a sugestão verificada e não devem ser presumidas adequadas a crianças ou bebês. A página municipal detalhada retornou acesso negado; os horários e acessos foram conferidos no diretório oficial e a trilha no Portal do Turista: https://turismo.curitiba.pr.gov.br/conteudo/parques-e-natureza/2722 .",
+    "updatedAt": "2026-12-29T17:51:45-03:00",
+    "activities": [
+      {
+        "id": "parque-municipal-passauna--visit",
+        "title": "Visita ao local",
+        "description": "Parque à beira da represa do Passaúna, no bairro Augusta, em Curitiba/PR, para contemplar a paisagem e escolher um trecho de caminhada. O portal municipal de turismo descreve mirante e trilha ecológica de 3,5 km junto ao lago, com pontes de madeira; não é necessário tratar o percurso completo como meta para uma visita com crianças. O diretório oficial informa abertura diária das 6h às 19h, na Rua Ângelo Marqueto, 2528, Augusta, e acesso secundário pela Rua Eduardo Sprada, 8697. Horários excepcionais de feriados não foram confirmados. O guia turístico municipal descreve mirante de 12 metros de altura e trilha junto à represa; mantenha supervisão próxima das crianças junto à água, nas pontes e no mirante. Pavimentação integral, circulação com carrinho, banheiros e fraldário não foram confirmados nas fontes acessíveis. Não foram publicadas nessas páginas condições de cobrança ou reserva para a visita; custo permanece não confirmado. O guia menciona caiaque, canoa havaiana e stand up paddle, mas não estabelece operador, preços, disponibilidade nem idade/altura mínima: essas modalidades não integram a sugestão verificada e não devem ser presumidas adequadas a crianças ou bebês. A página municipal detalhada retornou acesso negado; os horários e acessos foram conferidos no diretório oficial e a trilha no Portal do Turista: https://turismo.curitiba.pr.gov.br/conteudo/parques-e-natureza/2722 .",
+        "updatedAt": "2026-12-29T17:51:45-03:00",
+        "checkedAt": "2026-12-29",
+        "url": "https://locais.curitiba.pr.gov.br/parque-municipal-passauna/1549",
+        "kind": "visit",
+        "startsAt": null,
+        "endsAt": null
       }
     ]
   }
