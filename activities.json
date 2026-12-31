@@ -3059,5 +3059,61 @@
         "endsAt": null
       }
     ]
+  },
+  {
+    "id": "bosque-zaninelli",
+    "name": "Bosque Zaninelli (Unilivre)",
+    "category": "park",
+    "city": "Curitiba/PR",
+    "area": "curitiba",
+    "setting": "outdoor",
+    "cost": "unknown",
+    "description": "No terreno de uma antiga pedreira, a Universidade Livre do Meio Ambiente usa formas e cores para representar terra, fogo, água e ar. Convide as crianças a procurar esses quatro elementos na arquitetura em meio ao bosque.",
+    "logisticsNote": "A proposta é observar a construção pelo lado de fora, sem contar com entrada no edifício ou visita guiada. Confirme os horários antes de sair, especialmente em feriados. O guia municipal não detalha cobrança, acesso com carrinho de bebê ou fraldário para este passeio.",
+    "crowdNote": "Não há previsão de lotação confirmada.",
+    "activities": [
+      {
+        "id": "bosque-zaninelli--visit",
+        "title": "Visita ao local",
+        "description": "No terreno de uma antiga pedreira, a Universidade Livre do Meio Ambiente usa formas e cores para representar terra, fogo, água e ar. Convide as crianças a procurar esses quatro elementos na arquitetura em meio ao bosque. A proposta é observar a construção pelo lado de fora, sem contar com entrada no edifício ou visita guiada. Confirme os horários antes de sair, especialmente em feriados. O guia municipal não detalha cobrança, acesso com carrinho de bebê ou fraldário para este passeio.",
+        "kind": "visit",
+        "startsAt": null,
+        "endsAt": null,
+        "url": "https://turismo.curitiba.pr.gov.br/conteudo/parques-e-natureza/2722",
+        "checkedAt": "2026-12-31",
+        "updatedAt": "2026-12-31T17:47:11-03:00"
+      }
+    ],
+    "url": "https://turismo.curitiba.pr.gov.br/conteudo/parques-e-natureza/2722",
+    "checkedAt": "2026-12-31",
+    "updatedAt": "2026-12-31T17:47:11-03:00"
+  },
+  {
+    "id": "parque-sao-lourenco",
+    "name": "Parque São Lourenço",
+    "category": "park",
+    "city": "Curitiba/PR",
+    "area": "curitiba",
+    "setting": "outdoor",
+    "cost": "unknown",
+    "description": "Uma caminhada pela vegetação nativa do parque pode terminar no Jardim das Esculturas João Turin. Uma brincadeira para o caminho é escolher uma escultura e imitar sua pose.",
+    "logisticsNote": "O passeio ao ar livre independe da visita interna ao Memorial Paranista. O guia menciona carrinhos de rolimã, mas não confirma empréstimo, idade mínima nem condições de uso. Confirme os horários antes de sair, especialmente em feriados. O guia municipal não detalha cobrança, acesso com carrinho de bebê ou fraldário para este passeio.",
+    "crowdNote": "Não há previsão de lotação confirmada.",
+    "activities": [
+      {
+        "id": "parque-sao-lourenco--visit",
+        "title": "Visita ao local",
+        "description": "Uma caminhada pela vegetação nativa do parque pode terminar no Jardim das Esculturas João Turin. Uma brincadeira para o caminho é escolher uma escultura e imitar sua pose. O passeio ao ar livre independe da visita interna ao Memorial Paranista. O guia menciona carrinhos de rolimã, mas não confirma empréstimo, idade mínima nem condições de uso. Confirme os horários antes de sair, especialmente em feriados. O guia municipal não detalha cobrança, acesso com carrinho de bebê ou fraldário para este passeio.",
+        "kind": "visit",
+        "startsAt": null,
+        "endsAt": null,
+        "url": "https://turismo.curitiba.pr.gov.br/conteudo/parques-e-natureza/2722",
+        "checkedAt": "2026-12-31",
+        "updatedAt": "2026-12-31T17:47:11-03:00"
+      }
+    ],
+    "url": "https://turismo.curitiba.pr.gov.br/conteudo/parques-e-natureza/2722",
+    "checkedAt": "2026-12-31",
+    "updatedAt": "2026-12-31T17:47:11-03:00"
   }
 ]
