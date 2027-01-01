@@ -537,20 +537,20 @@
     "area": "curitiba",
     "setting": "outdoor",
     "cost": "unknown",
-    "description": "Um grande parque no bairro Santo Inácio para um passeio ao ar livre sem roteiro fixo, com fauna nativa, áreas de lazer e lugares para comer.",
+    "description": "Um grande parque no bairro Santo Inácio para um passeio ao ar livre sem roteiro fixo, com fauna nativa, áreas de lazer e lugares para comer. Além dos parquinhos, procure a Casa da Leitura Manoel Carlos Karam e, ao lado, o Teatro da Maria Fumaça, espaço para contações de histórias e rodas de leitura. Consulte a programação antes de ir: não há sessão confirmada para uma data específica no guia.",
     "url": "https://turismo.curitiba.pr.gov.br/conteudo/parque-barigui/1702",
     "checkedAt": "2026-09-29",
     "crowdNote": "O guia oficial de turismo o descreve como o parque mais visitado da cidade. Não conte com um passeio tranquilo por padrão; o movimento atual e a lotação em eventos especiais são desconhecidos.",
     "logisticsNote": "A fonte informa acesso diário, estacionamento e restaurante. Não informa valores de entrada nem a existência de fraldário. Mantenha uma distância respeitosa dos animais silvestres.",
-    "updatedAt": "2026-10-05T17:53:13-03:00",
+    "updatedAt": "2027-01-01T17:47:26-03:00",
     "activities": [
       {
         "id": "parque-barigui--visit",
         "title": "Visita ao local",
-        "description": "Um grande parque no bairro Santo Inácio para um passeio ao ar livre sem roteiro fixo, com fauna nativa, áreas de lazer e lugares para comer.",
-        "updatedAt": "2026-09-29T10:02:23-03:00",
-        "checkedAt": "2026-09-29",
-        "url": "https://turismo.curitiba.pr.gov.br/conteudo/parque-barigui/1702",
+        "description": "Um grande parque no bairro Santo Inácio para um passeio ao ar livre sem roteiro fixo, com fauna nativa, áreas de lazer e lugares para comer. Além dos parquinhos, procure a Casa da Leitura Manoel Carlos Karam e, ao lado, o Teatro da Maria Fumaça, espaço para contações de histórias e rodas de leitura. Consulte a programação antes de ir: não há sessão confirmada para uma data específica no guia.",
+        "updatedAt": "2027-01-01T17:47:26-03:00",
+        "checkedAt": "2027-01-01",
+        "url": "https://turismo.curitiba.pr.gov.br/conteudo/parques-e-natureza/2722",
         "kind": "visit",
         "startsAt": null,
         "endsAt": null
@@ -3115,5 +3115,33 @@
     "url": "https://turismo.curitiba.pr.gov.br/conteudo/parques-e-natureza/2722",
     "checkedAt": "2026-12-31",
     "updatedAt": "2026-12-31T17:47:11-03:00"
+  },
+  {
+    "id": "museu-automovel-curitiba",
+    "name": "Museu do Automóvel de Curitiba",
+    "city": "Curitiba/PR",
+    "area": "curitiba",
+    "category": "museum",
+    "setting": "indoor",
+    "cost": "unknown",
+    "description": "No Parque Barigui, o Museu do Automóvel alterna mais de 150 veículos em 70 vagas de exposição. Uma brincadeira é comparar os faróis, as rodas e as cores dos carros de épocas diferentes.",
+    "logisticsNote": "A seleção de veículos varia. Confirme a abertura do museu e o valor da entrada antes de sair: os horários do parque não garantem acesso à exposição. O guia não informa sobre fraldário ou circulação com carrinho de bebê.",
+    "crowdNote": "O movimento do parque não indica a lotação do museu.",
+    "activities": [
+      {
+        "id": "museu-automovel-curitiba--visit",
+        "title": "Visita ao local",
+        "description": "No Parque Barigui, o Museu do Automóvel alterna mais de 150 veículos em 70 vagas de exposição. Uma brincadeira é comparar os faróis, as rodas e as cores dos carros de épocas diferentes. A seleção de veículos varia. Confirme a abertura do museu e o valor da entrada antes de sair: os horários do parque não garantem acesso à exposição. O guia não informa sobre fraldário ou circulação com carrinho de bebê.",
+        "kind": "visit",
+        "startsAt": null,
+        "endsAt": null,
+        "updatedAt": "2027-01-01T17:47:26-03:00",
+        "checkedAt": "2027-01-01",
+        "url": "https://turismo.curitiba.pr.gov.br/conteudo/parques-e-natureza/2722"
+      }
+    ],
+    "updatedAt": "2027-01-01T17:47:26-03:00",
+    "checkedAt": "2027-01-01",
+    "url": "https://turismo.curitiba.pr.gov.br/conteudo/parques-e-natureza/2722"
   }
 ]
